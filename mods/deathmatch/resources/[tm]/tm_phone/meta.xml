@@ -1,0 +1,279 @@
+<meta>
+    <info author="Adams" type="script" description="New Phone" />
+    <min_mta_version client="1.5.8-9.20704" server="1.3.0-9.04570"></min_mta_version>
+	
+	<script src="c_phone_model.lua" type="client"   />
+		
+	<file src="style/tm_phone/styleSettings.txt" type="client" cache="false"/>
+	<file src="style/tm_phone/font.otf" type="client" cache="false"/>
+    
+    <script src="c_phone_functions.lua" type="client"/>
+    <script src="c_phone.lua" type="client"/>
+    <script src="c_phone_anim.lua" type="client"/>
+    <script src="c_phone_sms.lua" type="client"/>
+    <script src="c_phone_notification.lua" type="client"/>
+    <script src="s_phone_notification.lua" type="server"/>
+	
+    <script src="apps/c_appstore.lua" type="client"/>
+    <script src="apps/c_appview.lua" type="client"/>
+    <script src="apps/c_weather.lua" type="client"/>
+    <script src="apps/c_phonebook.lua" type="client"/>
+    <script src="apps/c_notes.lua" type="client"/>
+    <script src="apps/c_contacts.lua" type="client"/>
+    <script src="apps/c_health.lua" type="client"/>
+    <script src="apps/c_maps.lua" type="client"   />
+    <script src="apps/c_settings.lua" type="client"   />
+    <script src="apps/c_youtube.lua" type="client"   />
+    <script src="apps/c_youtube_music.lua" type="client"   />
+    <script src="apps/c_google.lua" type="client"   />
+    <script src="apps/c_tracker.lua" type="client"   />
+	
+	<script src="apps/c_banking.lua" type="client"/>
+    <script src="apps/s_banking.lua" type="server"/>
+
+    <script src="apps/c_calculator.lua" type="client"   />
+	<file src="apps/calculator.html"  />
+	<script src="apps/c_snake.lua" type="client"   />
+	<file src="apps/snake.html" />
+	<script src="apps/c_flappydino.lua" type="client"   />
+	<file src="apps/flappydino.html"  />
+	
+	<script src="apps/c_darkmarket.lua" type="client"   />
+    <script src="apps/s_darkmarket.lua" type="server"   />
+	
+	<script src="apps/c_adverts.lua" type="client"   />
+    <script src="apps/s_adverts.lua" type="server"   />
+	
+	<script src="apps/c_news.lua" type="client"   />
+    <script src="apps/s_news.lua" type="server"   />
+	
+    <script src="g_phone.lua" type="shared"   />
+    <script src="s_phone_functions.lua" type="server"  />
+    <script src="s_phone.lua" type="server"  />
+    <script src="s_phone_cmd.lua" type="server"  />
+    <script src="s_phone_sms.lua" type="server"  />
+    <script src="s_phone_hotlines.lua" type="server"  />
+	
+    <export function="phoneSendNPCTextMessage" type="server"/>
+	
+    <export function="getRandomPhoneNumber" type="server"/>
+    
+    <file src="files/phonemodel.dff"  />
+    <file src="files/phonemodel.txd"  />
+    
+    <file src="apps/adverts/noimage.png"  />
+    <file src="apps/darkadverts/noimage.png"  />
+    <file src="apps/news/noimage.png"  />
+	
+    <file src="files/location.png"  />
+    <file src="files/blips/0.png" type="client"></file>
+    <file src="files/blips/1.png" type="client"></file>
+    <file src="files/blips/2.png" type="client"></file>
+    <file src="files/blips/3.png" type="client"></file>
+    <file src="files/blips/4.png" type="client"></file>
+    <file src="files/blips/5.png" type="client"></file>
+    <file src="files/blips/6.png" type="client"></file>
+    <file src="files/blips/7.png" type="client"></file>
+    <file src="files/blips/8.png" type="client"></file>
+    <file src="files/blips/9.png" type="client"></file>
+    <file src="files/blips/10.png" type="client"></file>
+    <file src="files/blips/11.png" type="client"></file>
+    <file src="files/blips/12.png" type="client"></file>
+    <file src="files/blips/13.png" type="client"></file>
+    <file src="files/blips/14.png" type="client"></file>
+    <file src="files/blips/15.png" type="client"></file>
+    <file src="files/blips/16.png" type="client"></file>
+    <file src="files/blips/17.png" type="client"></file>
+    <file src="files/blips/18.png" type="client"></file>
+    <file src="files/blips/19.png" type="client"></file>
+    <file src="files/blips/20.png" type="client"></file>
+    <file src="files/blips/21.png" type="client"></file>
+    <file src="files/blips/22.png" type="client"></file>
+    <file src="files/blips/23.png" type="client"></file>
+    <file src="files/blips/24.png" type="client"></file>
+    <file src="files/blips/25.png" type="client"></file>
+    <file src="files/blips/26.png" type="client"></file>
+    <file src="files/blips/27.png" type="client"></file>
+    <file src="files/blips/28.png" type="client"></file>
+    <file src="files/blips/29.png" type="client"></file>
+    <file src="files/blips/30.png" type="client"></file>
+    <file src="files/blips/31.png" type="client"></file>
+    <file src="files/blips/32.png" type="client"></file>
+    <file src="files/blips/33.png" type="client"></file>
+    <file src="files/blips/34.png" type="client"></file>
+    <file src="files/blips/35.png" type="client"></file>
+    <file src="files/blips/36.png" type="client"></file>
+    <file src="files/blips/37.png" type="client"></file>
+    <file src="files/blips/38.png" type="client"></file>
+    <file src="files/blips/39.png" type="client"></file>
+    <file src="files/blips/40.png" type="client"></file>
+    <file src="files/blips/41.png" type="client"></file>
+    <file src="files/blips/42.png" type="client"></file>
+    <file src="files/blips/43.png" type="client"></file>
+    <file src="files/blips/44.png" type="client"></file>
+    <file src="files/blips/45.png" type="client"></file>
+    <file src="files/blips/46.png" type="client"></file>
+    <file src="files/blips/47.png" type="client"></file>
+    <file src="files/blips/48.png" type="client"></file>
+    <file src="files/blips/49.png" type="client"></file>
+    <file src="files/blips/50.png" type="client"></file>
+    <file src="files/blips/51.png" type="client"></file>
+    <file src="files/blips/52.png" type="client"></file>
+    <file src="files/blips/53.png" type="client"></file>
+    <file src="files/blips/54.png" type="client"></file>
+    <file src="files/blips/55.png" type="client"></file>
+    <file src="files/blips/56.png" type="client"></file>
+    <file src="files/blips/57.png" type="client"></file>
+    <file src="files/blips/58.png" type="client"></file>
+    <file src="files/blips/59.png" type="client"></file>
+    <file src="files/blips/60.png" type="client"></file>
+    <file src="files/blips/61.png" type="client"></file>
+    <file src="files/blips/62.png" type="client"></file>
+    <file src="files/blips/63.png" type="client"></file>
+    
+    <file src="files/phoneframe.png"  />
+    <file src="files/seperator.png"  />
+	
+    <file src="files/notification.png"  />
+    <file src="files/notification.wav"  />
+	
+    <file src="files/wallpapers/off.png"  />
+    <file src="files/wallpapers/mask.png"  />
+    <file src="files/wallpapers/greymenu.png"  />
+    <file src="files/wallpapers/darkmenu.png"  />
+    <file src="files/wallpapers/menu.png"  />
+    <file src="files/wallpapers/bluebg.png"  />
+    <file src="files/wallpapers/messagebg.png"  />
+    <file src="files/wallpapers/messagepoint.png"  />
+    <file src="files/wallpapers/weather.png"  />
+    <file src="files/wallpapers/calculator.png"  />
+    <file src="files/wallpapers/snake.png"  />
+    <file src="files/wallpapers/banking.png"  />
+    <file src="files/wallpapers/appstore.png"  />
+    <file src="files/wallpapers/flappydino.png"  />
+    <file src="files/wallpapers/news.png"  />
+    <file src="files/wallpapers/newsfull.png"  />
+    <file src="files/wallpapers/darkmarket.png"  />
+    <file src="files/wallpapers/abstractmenu.png"  />
+    <file src="files/wallpapers/1.png"  />
+    <file src="files/wallpapers/2.png"  />
+    <file src="files/wallpapers/3.png"  />
+    <file src="files/wallpapers/4.png"  />
+    <file src="files/wallpapers/5.png"  />
+    <file src="files/wallpapers/6.png"  />
+    <file src="files/wallpapers/7.png"  />
+    <file src="files/wallpapers/8.png"  />
+    <file src="files/wallpapers/9.png"  />
+    <file src="files/wallpapers/10.png"  />
+    <file src="files/wallpapers/11.png"  />
+    <file src="files/wallpapers/12.png"  />
+    <file src="files/wallpapers/13.png"  />
+    <file src="files/wallpapers/14.png"  />
+    <file src="files/wallpapers/15.png"  />
+    <file src="files/wallpapers/16.png"  />
+    <file src="files/wallpapers/17.png"  />
+    <file src="files/wallpapers/18.png"  />
+    <file src="files/wallpapers/19.png"  />
+    <file src="files/wallpapers/20.png"  />
+    <file src="files/wallpapers/21.png"  />
+    <file src="files/wallpapers/22.png"  />
+    <file src="files/wallpapers/23.png"  />
+    <file src="files/wallpapers/24.png"  />
+    <file src="files/wallpapers/25.png"  />
+	
+    <file src="files/cases/blue.png"  />
+    <file src="files/cases/pink.png"  />
+    <file src="files/cases/gold.png"  />
+    <file src="files/cases/red.png"  />
+    <file src="files/cases/green.png"  />
+    <file src="files/cases/supreme.png"  />
+    <file src="files/cases/bapeovo.png"  />
+    
+    <file src="files/sounds/vibrate.mp3"  />
+	
+    <file src="files/sounds/ring1.mp3"  />
+    <file src="files/sounds/ring2.mp3"  />
+    <file src="files/sounds/ring3.mp3"  />
+    <file src="files/sounds/ring4.mp3"  />
+    <file src="files/sounds/ring5.wav"  />
+    <file src="files/sounds/ring6.wav"  />
+    <file src="files/sounds/ring7.wav"  />
+	
+	<file src="files/sounds/sms1.mp3"  />
+    <file src="files/sounds/sms2.mp3"  />
+    <file src="files/sounds/sms3.mp3"  />
+    <file src="files/sounds/sms4.mp3"  />
+    <file src="files/sounds/sms5.mp3"  />
+	
+    <file src="files/sounds/calling.mp3"  />
+    <file src="files/sounds/busy.mp3"  />
+    <file src="files/sounds/hangup.mp3"  />
+    <file src="files/sounds/dispatch.mp3"  />
+    
+    <file src="files/icons/weather/sunny.png"  />
+    <file src="files/icons/weather/cloudy.png"  />
+    <file src="files/icons/weather/rain.png"  />
+    <file src="files/icons/weather/foggy.png"  />
+    <file src="files/icons/weather/sunnysmoggy.png"  />
+    <file src="files/icons/weather/extrasunny.png"  />
+    
+    <file src="files/map.png"  />
+    <file src="files/icons/selected.png"  />
+    <file src="files/icons/loud.png"  />
+    <file src="files/icons/vibrate.png"  />
+    <file src="files/icons/silent.png"  />
+    <file src="files/icons/sound.png"  />
+    <file src="files/icons/send.png"  />
+    <file src="files/icons/edit.png"  />
+    <file src="files/icons/callhistory.png"  />
+    <file src="files/icons/back.png"  />
+    <file src="files/icons/hp.png"  />
+    <file src="files/icons/armor.png"  />
+    <file src="files/icons/delete.png"  />
+    <file src="files/icons/newslogo.png"  />
+    <file src="files/icons/banking.png"  />
+    <file src="files/icons/Network.png"  />
+    <file src="files/icons/Power.png"  />
+    
+    <file src="files/icons/numbers/1.png"  />
+    <file src="files/icons/numbers/2.png"  />
+    <file src="files/icons/numbers/3.png"  />
+    <file src="files/icons/numbers/4.png"  />
+    <file src="files/icons/numbers/5.png"  />
+    <file src="files/icons/numbers/6.png"  />
+    <file src="files/icons/numbers/7.png"  />
+    <file src="files/icons/numbers/8.png"  />
+    <file src="files/icons/numbers/9.png"  />
+    <file src="files/icons/numbers/0.png"  />
+    <file src="files/icons/numbers/call.png"  />
+    <file src="files/icons/numbers/accept.png"  />
+    <file src="files/icons/numbers/cancel.png"  />
+    <file src="files/icons/numbers/endcall.png"  />
+    <file src="files/icons/numbers/loudspeakeroff.png"  />
+    <file src="files/icons/numbers/loudspeakeron.png"  />
+    
+    <file src="files/icons/Maps.png"  />
+    <file src="files/icons/Settings.png"  />
+    <file src="files/icons/Wallet.png"  />
+    <file src="files/icons/Home.png"  />
+    <file src="files/icons/Notes.png"  />
+    <file src="files/icons/Weather.png"  />
+    <file src="files/icons/Phone.png"  />
+    <file src="files/icons/Jobs.png"  />
+    <file src="files/icons/Messages.png"  />
+    <file src="files/icons/Health.png"  />
+    <file src="files/icons/Contacts.png"  />
+    <file src="files/icons/AppStore.png"  />
+    <file src="files/icons/Phonebook.png"  />
+    <file src="files/icons/Marketplace.png"  />
+    <file src="files/icons/YouTube.png"  />
+    <file src="files/icons/YouTubeMusic.png"  />
+    <file src="files/icons/News.png"  />
+    <file src="files/icons/Calculator.png"  />
+    <file src="files/icons/Google.png"  />
+    <file src="files/icons/Snake.png"  />
+    <file src="files/icons/DarkMarket.png"  />
+    <file src="files/icons/FlappyDino.png"  />
+    
+    <file src="files/font.otf"  />
+</meta>

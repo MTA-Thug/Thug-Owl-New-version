@@ -1,0 +1,47 @@
+<meta>
+	<info author="TMTMTL"/>
+
+	<script src="g_staff.lua" type="shared" cache="false"/>
+
+	<file src="invite.ogg" />
+
+	<export function="getDefaultStaffLevels" type="shared"/>
+	
+	<export function="getAdminTitles" type="shared"/>
+	<export function="getStaffTitles" type="shared"/>
+	
+	<export function="isPlayerStaff" type="shared"/>
+	<export function="getStaffTitle" type="shared"/>
+	
+	<export function="isPlayerTrialScripter" type="shared"/> <!-- isPlayerTester -->
+	<export function="isPlayerScripter" type="shared"/> <!-- isPlayerScripter -->
+	<export function="isPlayerHeadScripter" type="shared"/> <!-- isPlayerLeadScripter -->
+	<export function="getScripterLevel" type="shared"/>
+	
+	<export function="isPlayerTrialSupporter" type="shared"/>
+	<export function="isPlayerSupporter" type="shared"/> <!-- isPlayerSupporter -->
+	<export function="isPlayerHeadSupporter" type="shared"/> <!-- isPlayerSupportManager -->
+	
+	<export function="isPlayerTrialMapper" type="shared"/>
+	<export function="isPlayerMapper" type="shared"/> <!-- isPlayerMappingTeamMember -->
+	<export function="isPlayerMapperLeader" type="shared"/> <!-- isPlayerMappingTeamLeader -->
+	
+	<export function="isPlayerTrialFMT" type="shared"/>
+	<export function="isPlayerFMT" type="shared"/> <!-- isPlayerFMTMember -->
+	<export function="isPlayerHeadFMT" type="shared"/> <!-- isPlayerFMTLeader -->
+	
+	<export function="isPlayerTrialVMT" type="shared"/>
+	<export function="isPlayerVMT" type="shared"/> <!-- isPlayerVCTMember -->
+	<export function="isPlayerHeadVMT" type="shared"/> <!-- isPlayerVehicleConsultant -->
+	
+	<export function="getAdminLevel" type="shared"/>
+	<export function="isPlayerTrialAdmin" type="shared"/>
+	<export function="isPlayerAdmin" type="shared"/>
+	<export function="isPlayerSeniorAdmin" type="shared"/>
+	<export function="isPlayerLeadAdmin" type="shared"/>
+	<export function="isPlayerHeadAdmin" type="shared"/>
+
+	<min_mta_version server="1.5.4-9.11413" />
+	
+	<download_priority_group>100</download_priority_group>
+</meta>

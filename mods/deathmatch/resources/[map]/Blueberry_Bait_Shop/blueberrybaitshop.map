@@ -1,0 +1,15 @@
+<map edf:definitions="editor_main">
+    <removeWorldObject id="removeWorldObject (sw_SHED07) (1)" radius="14.807077" interior="-1" model="12943" lodModel="13189" posX="92.125" posY="-164.91406" posZ="1.58594" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (sw_shedInterior01) (1)" radius="11.195211" interior="-1" model="12942" lodModel="0" posX="92.125" posY="-164.91406" posZ="1.58594" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (sw_pipepile01) (1)" radius="16.586212" interior="-1" model="12927" lodModel="13029" posX="93.40625" posY="-173.82812" posZ="1.96875" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_GARRAGE1) (1)" radius="7.1236353" interior="-1" model="1482" lodModel="0" posX="93.03906" posY="-159.10937" posZ="2.91406" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (portakabin) (1)" radius="7.7205863" interior="-1" model="1684" lodModel="0" posX="81.125" posY="-152.73437" posZ="3.07031" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_SCAFFOLD) (1)" radius="5.7421122" interior="-1" model="1426" lodModel="0" posX="97.91406" posY="-148.65625" posZ="1.65625" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <object id="object (tikisign02_lvs) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="8537" scale="1" doublesided="false" collisions="true" posX="91.9" posY="-165.3" posZ="1.5" rotX="0" rotY="0" rotZ="270"></object>
+    <object id="object (DYN_CRATE_2) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1449" scale="1" doublesided="false" collisions="true" posX="95.1" posY="-170.60001" posZ="2.1" rotX="0" rotY="0" rotZ="0"></object>
+    <object id="object (DYN_BOX_PILE_2) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1438" scale="1" doublesided="false" collisions="true" posX="85.4" posY="-171.5" posZ="1.6" rotX="0" rotY="0" rotZ="358.495"></object>
+    <object id="object (blockpallet) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1685" scale="1" doublesided="false" collisions="true" posX="79.8" posY="-173.5" posZ="2.3" rotX="0" rotY="0" rotZ="0"></object>
+    <object id="object (CJ_Dumpster) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1345" scale="1" doublesided="false" collisions="true" posX="95.4" posY="-163" posZ="2.7" rotX="0" rotY="0" rotZ="0"></object>
+    <object id="object (CJ_EASYCHAIR1) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1735" scale="1" doublesided="false" collisions="true" posX="97.6" posY="-165.60001" posZ="1.9" rotX="0" rotY="0" rotZ="45"></object>
+    <object id="object (lod_oiltank) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="3296" scale="1" doublesided="false" collisions="true" posX="84.5" posY="-150.10001" posZ="6.3" rotX="0" rotY="0" rotZ="270"></object>
+</map>

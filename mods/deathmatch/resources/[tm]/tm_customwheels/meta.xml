@@ -1,0 +1,29 @@
+<meta>
+    <info author="TMTMTL" type="script" description="" />
+    <min_mta_version client="1.5.7-9.20642"></min_mta_version>
+	
+	<file src="files/mta-helper.fx" />
+    <file src="files/shader.fx" />
+	
+    <file src="files/ratchet.mp3" />
+    <file src="files/impact.mp3" />
+    
+	<script src="g_customwheels.lua" type="shared" cache="false" />
+    <script src="c_customwheels.lua" type="client" cache="false" />
+    <script src="c_customwheels_gui.lua" type="client" cache="false" />
+    <script src="c_customwheels_sounds.lua" type="client" cache="false" />
+    <script src="c_customwheels_paint.lua" type="client" cache="false" />
+    <script src="s_customwheels.lua" type="server" />
+	
+	<export function="getCustomWheelName" type="shared"/>
+	<export function="getCustomWheelType" type="shared"/>
+	
+	<export function="doesVehicleHaveCustomWheels" type="shared"/>
+	<export function="canWheelsBeEdited" type="shared"/>
+	
+	<export function="loadVehicleCustomWheels" type="server"/>
+	<export function="addCustomWheelsToVehicle" type="server"/>
+	<export function="removeCustomWheelsFromVehicle" type="server"/>
+    
+    <min_mta_version server="1.5.8-9.20837"></min_mta_version>
+</meta>

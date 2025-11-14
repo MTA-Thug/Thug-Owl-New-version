@@ -1,0 +1,4 @@
+<meta>
+	<info author="Nando / TM" type="script"/>
+	<script src='s_startup.lua' type='server'/>
+</meta>

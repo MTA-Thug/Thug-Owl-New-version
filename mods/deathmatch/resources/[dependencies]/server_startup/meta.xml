@@ -1,0 +1,5 @@
+<meta>
+	<info author="TM" type="script"/>
+	<script src='s_start.lua' type='server'/>
+	<script src='c_bye.lua' type='client' cache="false"/>
+</meta>

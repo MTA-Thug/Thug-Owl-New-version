@@ -1,0 +1,40 @@
+<meta>
+	<info author="OwlGaming MTA Scripting Team" type="script" description="Fuel System"/>	
+	
+	<script src="g_fuel.lua" type="shared" />
+		
+	<script src="deplete_s.lua" type="server" />
+	<script src='deplete_c.lua' type='client' cache='false' />
+	
+	<script src="c_fuel_bank.lua" type="client" />
+	<script src="s_fuel_bank.lua" type="server" />
+	
+	<script src="s_fuel_pumps_admin.lua" type="server" />
+	
+	<script src="s_fuel_pumps.lua" type="server" />
+	<script src="c_fuel_pumps.lua" type="client" cache="false"/>
+	<script src="c_fuel_pump_gui.lua" type="client" cache="false"/>
+
+	<export function="getMaxFuel" type="shared" />
+	<export function="getVehicleFuelName" type="shared" />
+	<export function="isFuelCorrect" type="shared" />
+    <min_mta_version server="1.5.5-9.14060"></min_mta_version>
+	
+	<file src="files/pump.dff"/>
+	<file src="files/pump.txd"/>
+	
+	<file src="files/pumpdiesel.col"/>
+	<file src="files/pumpdiesel.dff"/>
+	<file src="files/pumpdiesel.txd"/>
+	
+	<file src="files/pumpelectric.col"/>
+	<file src="files/pumpelectric.dff"/>
+	<file src="files/pumpelectric.txd"/>
+	
+	<file src="files/pumpgun.col"/>
+	<file src="files/pumpgun.dff"/>
+	<file src="files/pumpgun.txd"/>
+	<file src="files/filling.mp3"/>
+	<file src="files/takepump.mp3"/>
+	<file src="files/selectvehicle.mp3"/>
+</meta>

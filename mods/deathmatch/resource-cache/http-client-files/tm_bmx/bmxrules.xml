@@ -1,0 +1,15 @@
+<content>
+1. No es necesario interpretar acrobacias, saltos y trucos. Esto es para evitar el spam de combinaciones y ahorrar tiempo al presionar teclas mientras controlas a tu personaje en el aire, etc.
+
+2. Todas las lesiones y caídas deben ser interpretadas.
+
+3. Interpreta la capacidad de tu personaje para hacer BMX de manera realista. Una abuela de 69 años no va a subirse a una bicicleta y empezar a montar, realizando trucos impresionantes, etc.
+
+4. Si ves a un jugador que no cumple con estas reglas, presiona F2 o usa /report para informar a un Administrador. El jugador será tratado en consecuencia.
+
+Scripts:
+Mientras estés dentro del skatepark, se activan las posibilidades de hacer fakies (moverse hacia atrás), pedalear más rápido y saltar alto.
+Usando 'Q' y 'E' podrás rotar mejor para realizar trucos rotatorios como 180's, 360's, flairs, etc.
+También puedes usar las teclas de flecha "Arriba" y "Abajo" para rotar hacia adelante y hacia atrás, lo que te permite realizar volteretas hacia adelante y hacia atrás. Estas teclas también están asignadas a "Mouse1" (Inclinarse hacia atrás) y "Mouse2" (Inclinarse hacia adelante) y son mucho más convenientes. (Debes reasignar tus teclas para inclinarse hacia adelante/atrás)
+La gravedad es ligeramente menor para permitir transiciones más suaves y mejor física al usar los ramps.
+</content>

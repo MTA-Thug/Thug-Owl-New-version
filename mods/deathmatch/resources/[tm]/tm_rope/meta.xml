@@ -1,0 +1,18 @@
+<meta>
+    <info author="TMTMTL" type="script" version="1.0" name="Rope Resource" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+	
+	<script src="g_rope.lua" type="shared" cache="false"/>
+	
+    <script src="c_grappling.lua" type="client" cache="false"/>
+    <script src="s_grappling.lua" type="server" cache="false"/>
+
+    <script src="c_swatrope.lua" type="client" cache="false"/>
+    <script src="s_swatrope.lua" type="server" />
+	
+	<export function="destroyGrapplingHook" type="server"/>
+	
+	<file src="files/grapplinghook.txd" />
+	<file src="files/grapplinghook.dff" />
+	<file src="files/grapplinghook.col" />
+</meta>

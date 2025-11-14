@@ -1,0 +1,7 @@
+<meta>
+	<script src="c_ammunation.lua" type="client" cache="false"/>
+
+	<file src="newammo.dff" cache="false"/>
+	<file src="newammo.txd"/>
+	<file src="newammo.col" cache="false"/>
+</meta>

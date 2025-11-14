@@ -1,0 +1,31 @@
+<map edf:definitions="editor_main">
+	<object id="object(csrsfence02_lvs)(1)" model="8674" posX="222.8200100" posY="-240.9200000" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(2)" model="8674" posX="192.7998000" posY="-251.2000000" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(3)" model="8674" posX="192.7998000" posY="-261.5000000" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(4)" model="8674" posX="217.6300000" posY="-271.8380100" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(5)" model="8674" posX="192.7998000" posY="-266.6503900" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(6)" model="8674" posX="197.9785200" posY="-271.8378900" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(telgrphpole02)(1)" model="1308" posX="203.2000000" posY="-271.8700000" posZ="3.2000000" rotX="0.0000000" rotY="180.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(telgrphpole02)(2)" model="1308" posX="212.2998000" posY="-271.8701200" posZ="3.2000000" rotX="0.0000000" rotY="179.9950000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(7)" model="8674" posX="222.8200100" posY="-266.6503900" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(8)" model="8674" posX="222.8203100" posY="-261.5000000" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(9)" model="8674" posX="222.8200100" posY="-251.2002000" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(csrsfence02_lvs)(10)" model="8674" posX="192.7998000" posY="-240.9199200" posZ="2.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(cxrf_floodlite_)(1)" model="3398" posX="193.3000000" posY="-271.3999900" posZ="0.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="135.0000000" dimension="0" interior="0" />
+	<object id="object(cxrf_floodlite_)(2)" model="3398" posX="222.4003900" posY="-271.4003900" posZ="0.0000000" rotX="0.0000000" rotY="0.0000000" rotZ="225.0000000" dimension="0" interior="0" />
+	<object id="object(trailer5_01)(1)" model="3171" posX="219.3000000" posY="-238.7000000" posZ="0.6000000" rotX="0.0000000" rotY="0.0000000" rotZ="45.0000000" dimension="0" interior="0" />
+	<object id="object(dyn_bar_b_q)(1)" model="1481" posX="215.7000000" posY="-237.1000100" posZ="1.3000000" rotX="0.0000000" rotY="0.0000000" rotZ="340.0000000" dimension="0" interior="0" />
+	<object id="object(binnt07_la)(6)" model="1810" posX="211.0000000" posY="-237.2000000" posZ="0.6000000" rotX="0.0000000" rotY="0.0000000" rotZ="355.0000000" dimension="0" interior="0" />
+	<object id="object(binnt07_la)(6)" model="1810" posX="208.7998000" posY="-237.2998000" posZ="0.6000000" rotX="0.0000000" rotY="0.0000000" rotZ="15.0000000" dimension="0" interior="0" />
+	<object id="object(binnt07_la)(6)" model="1810" posX="209.7998000" posY="-237.0996100" posZ="0.6000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(dyn_ladder_2)(1)" model="1437" posX="194.8000000" posY="-237.7000000" posZ="1.2000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(dump1)(1)" model="1227" posX="193.5000000" posY="-239.9500000" posZ="1.4000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(hub_graffitti)(1)" model="17969" posX="204.6499900" posY="-236.2200000" posZ="2.3000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="object(fire_hydrant)(1)" model="1211" posX="198.1000100" posY="-275.7999900" posZ="1.2000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(dyn_box_pile_2)(1)" model="1438" posX="195.8999900" posY="-237.0000000" posZ="0.6000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(gen_roofbit5)(1)" model="1691" posX="222.2000000" posY="-233.2000000" posZ="6.5000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(gen_roofbit1)(1)" model="1687" posX="215.5000000" posY="-228.3999900" posZ="6.9000000" rotX="0.0000000" rotY="0.0000000" rotZ="0.0000000" dimension="0" interior="0" />
+	<object id="object(gen_roofbit2)(1)" model="1688" posX="201.2000000" posY="-229.3999900" posZ="7.1000000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+	<object id="convertFFS (0)" model="13295" posX="207.8046900" posY="-249.1406200" posZ="7.0938000" rotX="0.0000000" rotY="0.0000000" rotZ="90.0000000" dimension="0" interior="0" />
+
+</map>

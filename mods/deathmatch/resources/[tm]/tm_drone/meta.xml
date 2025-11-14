@@ -1,0 +1,13 @@
+<meta>
+    <info type="script" version="0.1.0" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+    
+    <script src="c_drone.lua" type="client" cache="false"/>
+    <script src="g_drone.lua" type="shared" cache="false"/>
+    <script src="s_drone.lua" type="server" />
+    
+    <file src="files/scanlines.png" type="client" />
+	<file src="mods/dronevehicle.txd" type="client" />
+	<file src="mods/dronevehicle.dff" type="client" />
+
+</meta>

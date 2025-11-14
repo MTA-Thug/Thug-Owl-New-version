@@ -1,0 +1,14 @@
+<meta>
+	<info author="TMTMTL" type="script" description="Punch Machine Script" />
+   
+	<min_mta_version client="1.5.8-9.20704" server="1.3.0-9.04570"></min_mta_version>
+	
+	<file src="files/font.ttf"/>
+	<file src="files/shader.fx"/>
+	
+	<file src="files/punchmachine.mp3"/>
+	
+	<script src="s_punchmachine.lua" type="server" cache="false"/>
+	<script src="g_punchmachine.lua" type="shared" cache="false"/>
+	<script src="c_punchmachine.lua" type="client" cache="false"/>
+</meta>

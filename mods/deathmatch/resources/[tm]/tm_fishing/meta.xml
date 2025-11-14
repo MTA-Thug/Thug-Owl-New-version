@@ -1,0 +1,21 @@
+<meta>
+	<info author="TMTMTL" type="script" description="Commercial and Hobby Fishing Resource"/>
+	
+	<script src="c_fishing_line.lua" type="client"/>
+	<script src="s_fishing.lua" type="server" />
+	<script src="g_fishing.lua" type="shared" cache="false"/>
+	<script src="c_fishing.lua" type="client" cache="false"/>
+	<script src="c_fishing_anims.lua" type="client" cache="false"/>
+	<script src="c_fish_market.lua" type="client" cache="false"/>
+	<script src="s_fish_market.lua" type="server" cache="false"/>
+	
+	<file src="reeling.mp3" type="client" cache="false"/>
+	<file src="Fishingmod2.ifp" type="client" />
+	
+	<export function="playerEquipFishingRod" type="server"/>
+	<export function="getFishName" type="shared"/>
+	<export function="getRandomFish" type="shared"/>
+	<export function="toggleFishingRod" type="server"/>
+	<export function="baitTheHook" type="server"/>
+	<export function="getFishImage" type="client"/>
+</meta>

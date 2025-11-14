@@ -1,0 +1,10 @@
+<meta>
+    <info type="script" version="0.1.0" />
+    <min_mta_version client="1.5.5-9.14060"></min_mta_version>
+    
+    <!-- BMX / Skate Park System -->
+	<script src="g_bmx.lua" type="shared" />
+    <script src="s_bmx.lua" type="server" />
+    <script src="c_bmx.lua" type="client" />
+    <file src="bmxrules.xml" />
+</meta>

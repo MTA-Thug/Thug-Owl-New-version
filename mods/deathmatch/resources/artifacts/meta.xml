@@ -1,0 +1,18 @@
+<meta>
+	<info author="Exciter" type="script" description="Artifacts System: Handles artifacts (things players can wear that are not clothes)"/>
+
+	<script src="c_replace.lua" type="client"/>
+	<script src="c_artifacts.lua" type="client"/>
+	<script src="s_artifacts.lua" type="server"/>
+	<script src="g_artifacts.lua" type="client"/>
+	<script src="g_artifacts.lua" type="server"/>
+	<file src="texreplace.fx"></file>
+
+	<export function="getArtifacts" type="server" />
+	<export function="getArtifacts" type="client" />
+	<export function="countPlayerArtifacts" type="server" />
+	<export function="getPlayerArtifacts" type="server" />
+	<export function="isPlayerWearingArtifact" type="server" />
+
+	<file src="textures/medicbag.png"/>
+</meta>

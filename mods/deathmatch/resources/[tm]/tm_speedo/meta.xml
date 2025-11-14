@@ -1,0 +1,22 @@
+<meta>
+	<info author="Adams" type="script" description=""/>
+
+	<script src="c_speedo.lua" type="client" cache="false"/>
+	<file src="files/font.ttf" type="client"/>
+	
+	<file src="files/iconbg.png" type="client"/>
+	<file src="files/accident.png" type="client"/>
+	<file src="files/handbrake.png" type="client"/>
+	<file src="files/locks.png" type="client"/>
+	<file src="files/fuel.png" type="client"/>
+	<file src="files/fuel2.png" type="client"/>
+	<file src="files/speed40.png" type="client"/>
+	<file src="files/speed60.png" type="client"/>
+	<file src="files/speed90.png" type="client"/>
+	<file src="files/speed48.png" type="client"/>
+	<file src="files/speed80.png" type="client"/>
+	<file src="files/speed112.png" type="client"/>
+	
+	<export function="showSpeedo" type="client"/>
+	<export function="hideSpeedo" type="client"/>
+</meta>

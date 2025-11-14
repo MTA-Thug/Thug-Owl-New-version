@@ -1,0 +1,24 @@
+<meta>
+    <info author="OwlGaming MTA Scripting Team" type="script" description="Anticheat System" />
+    <min_mta_version client="1.6.0-9.21695"></min_mta_version>
+    <oop>true</oop>
+    
+    <script src="c_anticheat_2024.lua" type="client" cache="false" />
+    <script src="s_anticheat_2024.lua" type="server" />
+    
+    <script src="c_anticheat.lua" type="client" />
+    <script src="s_anticheat.lua" type="server" />
+    
+    <script src="s_element.lua" type="server" />
+    
+    <script src="s_pingkick.lua" type="server" />
+    
+    <export function="changeProtectedElementDataEx" type="server" />
+    <export function="setEld" type="server" />
+    
+    <export function="changeProtectedElementData" type="server" />
+    
+    <export function="protectElementData" type="server" />
+    <export function="allowElementData" type="server" />
+    <export function="fetchH" type="server" />
+</meta>

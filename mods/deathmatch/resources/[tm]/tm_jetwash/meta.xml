@@ -1,0 +1,30 @@
+<meta>
+    <info author="ADAMS // TMTMTL" type="script" description="Pressure Washer" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+	
+	<file src="files/mta-helper.fx" />
+    <file src="files/car_polish.fx" />
+	
+    <file src="files/texreplace.fx" />
+    <file src="files/texoverlay.fx" />
+    
+    <script src="c_dirt.lua" type="client" cache="false" />
+    <script src="s_dirt.lua" type="server" cache="false" />
+	
+    <script src="g_jetwash.lua" type="shared" cache="false" />
+    <script src="s_jetwash.lua" type="server" />
+    <script src="c_jetwash.lua" type="client" cache="false" />
+	
+    <file src="files/fire_ex.dff" />
+    <file src="files/fire_ex.txd" />
+
+    <file src="files/w_am_fire_exting.png" />
+    <file src="files/0.png" />
+    <file src="files/1.png" />
+    <file src="files/2.png" />
+    <file src="files/3.png" />
+    <file src="files/4.png" />
+    <file src="files/5.png" />
+	
+	<export function="setVehicleDirtStats" type="server"/>
+</meta>

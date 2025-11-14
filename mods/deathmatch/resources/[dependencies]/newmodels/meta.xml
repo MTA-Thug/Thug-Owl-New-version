@@ -1,0 +1,180 @@
+<meta>
+    <info author="Fernando" name="mta-add-models"
+      description="minimalistic library for adding new models to your server"
+      version="3.3.0"
+      type="script"/>
+    
+    <!-- DOCUMENTATION:
+        https://github.com/Fernando-A-Rocha/mta-add-models
+    -->
+
+    <!-- IMPORTANT TO HAVE THE VERSION
+      SPECIFIED SO THAT ADDED MODELS WORK AS EXPECTED
+      https://nightly.mtasa.com  -->
+    <min_mta_version client="1.6.0-9.22204.0" server="1.6.0-9.22204.0"></min_mta_version>
+	
+	<file src="models/wheels/UG2.txd"/>
+    <file src="models/wheels/130001.dff"/>
+    <file src="models/wheels/130001.col"/>
+	<file src="models/wheels/130002.dff"/>
+    <file src="models/wheels/130002.col"/>
+	<file src="models/wheels/130003.dff"/>
+    <file src="models/wheels/130003.col"/>
+	<file src="models/wheels/130004.dff"/>
+    <file src="models/wheels/130004.col"/>
+	<file src="models/wheels/130005.dff"/>
+    <file src="models/wheels/130005.col"/>
+	<file src="models/wheels/130006.dff"/>
+    <file src="models/wheels/130006.col"/>
+	<file src="models/wheels/130007.dff"/>
+    <file src="models/wheels/130007.col"/>
+	<file src="models/wheels/130008.dff"/>
+    <file src="models/wheels/130008.col"/>
+	<file src="models/wheels/130009.dff"/>
+    <file src="models/wheels/130009.col"/>
+	<file src="models/wheels/130010.dff"/>
+    <file src="models/wheels/130010.col"/>
+	<file src="models/wheels/130011.dff"/>
+    <file src="models/wheels/130011.col"/>
+	<file src="models/wheels/130012.dff"/>
+    <file src="models/wheels/130012.col"/>
+	<file src="models/wheels/130013.dff"/>
+    <file src="models/wheels/130013.col"/>
+	<file src="models/wheels/130014.dff"/>
+    <file src="models/wheels/130014.col"/>
+	
+	<file src="models/wheels/vehicle.txd"/>
+	<file src="models/wheels/130019.dff"/>
+    <file src="models/wheels/130019.col"/>
+    <file src="models/wheels/130020.dff"/>
+    <file src="models/wheels/130020.col"/>
+	<file src="models/wheels/130021.dff"/>
+    <file src="models/wheels/130021.col"/>
+	<file src="models/wheels/130022.dff"/>
+    <file src="models/wheels/130022.col"/>
+	<file src="models/wheels/130023.dff"/>
+	<file src="models/wheels/130023.col"/>
+	
+	<file src="models/wheels/130024.txd"/>
+	<file src="models/wheels/130024.dff"/>
+	<file src="models/wheels/130024.col"/>
+	
+	<file src="models/wheels/130025.txd"/>
+	<file src="models/wheels/130025.dff"/>
+	<file src="models/wheels/130025.col"/>
+	
+	<file src="models/wheels/sanchezsm.txd"/>
+	<file src="models/wheels/130015.dff"/>
+    <file src="models/wheels/130015.col"/>
+	<file src="models/wheels/130016.dff"/>
+    <file src="models/wheels/130016.col"/>
+	
+	<file src="models/wheels/turbinebike.txd"/>
+	<file src="models/wheels/130017.dff"/>
+    <file src="models/wheels/130017.col"/>
+	<file src="models/wheels/130018.dff"/>
+    <file src="models/wheels/130018.col"/>
+
+    <!-- Ped Mods -->
+    <file src="models/peds/*.dff"/>
+    <file src="models/peds/*.txd"/>
+	
+    <!-- Vehicle Mods -->
+    <file src="models/vehicles/*.dff"/>
+    <file src="models/vehicles/*.txd"/>
+
+
+    <!-- Object Mods -->
+	<file src="models/vehicleparts/20001.dff"/>
+	<file src="models/vehicleparts/20001.txd"/>
+	<file src="models/vehicleparts/20001.col"/>
+	<file src="models/vehicleparts/20002.dff"/>
+	<file src="models/vehicleparts/20002.txd"/>
+	<file src="models/vehicleparts/20002.col"/>
+	<file src="models/vehicleparts/20003.dff"/>
+	<file src="models/vehicleparts/20003.txd"/>
+	<file src="models/vehicleparts/20003.col"/>
+	<file src="models/vehicleparts/20004.dff"/>
+	<file src="models/vehicleparts/20004.txd"/>
+	<file src="models/vehicleparts/20004.col"/>
+	<file src="models/vehicleparts/20005.dff"/>
+	<file src="models/vehicleparts/20005.txd"/>
+	<file src="models/vehicleparts/20005.col"/>
+	<file src="models/vehicleparts/20006.dff"/>
+	<file src="models/vehicleparts/20006.txd"/>
+	<file src="models/vehicleparts/20006.col"/>
+	<file src="models/vehicleparts/20007.dff"/>
+	<file src="models/vehicleparts/20007.txd"/>
+	<file src="models/vehicleparts/20007.col"/>
+	<file src="models/vehicleparts/20008.dff"/>
+	<file src="models/vehicleparts/20008.txd"/>
+	<file src="models/vehicleparts/20008.col"/>
+	<file src="models/vehicleparts/20009.dff"/>
+	<file src="models/vehicleparts/20009.txd"/>
+	<file src="models/vehicleparts/20009.col"/>
+	
+    <file src="models/objects/*.dff"/>
+    <file src="models/objects/*.txd"/>
+    <file src="models/objects/*.col"/>
+	
+	<file src="models/weapons/*.dff" />
+    <file src="models/weapons/*.txd" />
+    <file src="models/weapons/*.col" />
+
+    <!-- Config Script -->
+    <script type="shared" src="_config.lua"/>
+
+    <!-- Updater Script (optional but recommended) -->
+    <script type="server" src="updater_s.lua"/>
+
+    <!-- Core Scripts -->
+    <script type="shared" src="shared.lua"/>
+    <script type="server" src="async_s.lua"/>
+    <script type="server" src="server.lua"/>
+    <script type="client" src="client.lua"/>
+
+    <!-- Serverside Mod List (mods defined in newmodels; optional, you can remove it) -->
+    <script type="server" src="mod_list.lua"/>
+
+    <!-- Exported functions (Client & Server) -->
+    <export type="shared" function="getModList"/>
+    <export type="shared" function="getDataNameFromType"/>
+    <export type="shared" function="getBaseModelDataName"/>
+    <export type="shared" function="getBaseModel"/>
+    <export type="shared" function="getModDataFromID"/>
+    <export type="shared" function="isDefaultID"/>
+    <export type="shared" function="isCustomModID"/>
+    <export type="shared" function="isRightModType"/>
+    <export type="shared" function="checkModelID"/>
+
+    <!-- Exported functions (Server only) -->
+    <export type="server" function="addExternalMod_IDFilenames"/>
+    <export type="server" function="addExternalMods_IDFilenames"/>
+    <export type="server" function="addExternalMod_CustomFilenames"/>
+    <export type="server" function="addExternalMods_CustomFileNames"/>
+    <export type="server" function="removeExternalMod"/>
+    <export type="server" function="removeExternalMods"/>
+
+    <!-- Exported functions (Client only) -->
+    <export type="client" function="isClientReady"/>
+    <export type="client" function="isModAllocated"/>
+    <export type="client" function="forceAllocate"/>
+    <export type="client" function="forceFreeAllocated"/>
+    <export type="client" function="forceDownloadMod"/>
+    <export type="client" function="isBusyDownloading"/>
+
+    <!-- NandoCrypt plugin script (optional - you can remove it, and edit _config.lua) -->
+    <script type="client" src="nando_decrypter"/>
+
+    <!-- Testing scripts (optional - you can remove them) -->
+    <script type="server" src="testing_server.lua"/>
+    <script type="client" src="testing_client.lua"/>
+
+    <!-- ACL permissions that this resource requires -->
+    <aclrequest>
+        <right name="function.kickPlayer" access="true" />
+        <right name="function.fetchRemote" access="true" />
+        <right name="function.startResource" access="true" />
+        <right name="function.stopResource" access="true" />
+    </aclrequest>
+</meta>

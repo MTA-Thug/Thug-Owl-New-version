@@ -1,0 +1,4 @@
+<meta>
+    <info author="TMTMTL" type="script" description="All Vehicles Tow" />	    <script src="c_trailers.lua" type="client" cache="false" />
+    <script src="s_trailers.lua" type="server" />
+</meta>

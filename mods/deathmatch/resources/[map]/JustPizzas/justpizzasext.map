@@ -1,0 +1,8 @@
+<map edf:definitions="editor_main">
+    <object id="object (lawnspraydoor1) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="5856" scale="1" doublesided="false" collisions="true" posX="1309.5" posY="-876.94" posZ="40.58" rotX="0" rotY="0" rotZ="90"></object>
+    <object id="object (CJ_Dumpster2) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="1344" scale="1" doublesided="false" collisions="true" posX="1311.1" posY="-852.40002" posZ="39.4" rotX="0" rotY="0" rotZ="354"></object>
+    <object id="object (CJ_Dumpster2) (2)" breakable="true" interior="0" alpha="255" dimension="0" model="1344" scale="1" doublesided="false" collisions="true" posX="1313.7" posY="-852.59998" posZ="39.4" rotX="0" rotY="0" rotZ="353.996"></object>
+    <object id="object (meshfence1_LAn) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="4100" scale="1" doublesided="false" collisions="true" posX="1342.3" posY="-861.20001" posZ="41.1" rotX="0" rotY="0" rotZ="51"></object>
+    <object id="object (meshfence1_LAn) (2)" breakable="true" interior="0" alpha="255" dimension="0" model="4100" scale="1" doublesided="false" collisions="true" posX="1342.4" posY="-875" posZ="41.1" rotX="0" rotY="0" rotZ="49.999"></object>
+    <object id="object (lhouse_barrier3) (1)" breakable="true" interior="0" alpha="255" dimension="0" model="997" scale="1" doublesided="false" collisions="true" posX="1328.6" posY="-877.20001" posZ="38.6" rotX="0" rotY="0" rotZ="1.75"></object>
+</map>

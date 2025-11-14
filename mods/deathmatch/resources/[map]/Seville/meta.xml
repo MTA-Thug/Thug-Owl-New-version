@@ -1,0 +1,13 @@
+<meta>
+
+    <script src="seville.lua" type="client" cache="false" />
+    <file src="files/wires.dff" cache="false" />
+    <file src="files/lasground2_las2.dff" cache="false" />
+    <file src="files/lasground2_las2.col" cache="false" />
+    <file src="files/lasground2_las2.txd" cache="false" />
+    <file src="files/sevilleland.txd" cache="false" />
+    <file src="files/sevilleland.dff" cache="false" />
+    <file src="files/sevilleland.col" cache="false" />
+    
+    <min_mta_version server="1.5.8-9.20957"></min_mta_version>
+</meta>

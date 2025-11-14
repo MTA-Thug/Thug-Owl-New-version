@@ -1,0 +1,11 @@
+<meta>
+	<script src="c_lcdsign.lua" type="client" cache="false"/>
+	<script src="g_lcdsign.lua" type="shared" cache="false"/>
+	<script src="s_lcdsign.lua" type="server" />
+	<file src="files/uv_scroll.fx" type="client" />
+	<file src="files/signs.fx" type="client" />
+	
+	<min_mta_version client="1.5.8-9.20704"></min_mta_version>
+	
+	<file src="files/font.ttf" type="client" />
+</meta>

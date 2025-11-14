@@ -1,0 +1,22 @@
+<meta>
+	<file src="files/circus.mp3"/>
+	<script src="g_pier_map.lua" type="shared"/>
+	<script src="c_pier_map.lua" type="client"/>
+
+	<file src="files/pierother.txd"/>
+	<file src="files/pierticket.dff"/>
+	<file src="files/pierticket.col"/>
+	<file src="files/pierfood.txd"/>
+	<file src="files/pieralpha.col"/>
+	<file src="files/pieralpha.dff"/>
+	<file src="files/pierarcade.col"/>
+	<file src="files/pierarcade.dff"/>
+	<file src="files/pierfood.col"/>
+	<file src="files/pierfood.dff"/>
+	
+	<map src="map/funfairstadium.map" dimension="0"></map>
+    <script src="map/mapEditorScriptingExtension_s.lua" type="server"></script>
+    <script src="map/mapEditorScriptingExtension_c.lua" type="client" validate="false"></script>
+	
+	<min_mta_version client="1.5.8-9.20979"></min_mta_version>
+</meta>

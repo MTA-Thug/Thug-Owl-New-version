@@ -1,0 +1,82 @@
+<meta>
+    <info author="ADAMS // TMTMTL" type="script" description="Blackjack" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+
+    <script src="g_casino.lua" type="shared" cache="false"/>
+	
+    <script src="c_blackjack.lua" type="client" cache="false" />
+    <script src="c_blackjack_mods.lua" type="client" cache="false" />
+    <script src="c_blackjack_objs.lua" type="client" cache="false" />
+    <script src="c_blackjack_gui.lua" type="client" cache="false" />
+	
+    <script src="s_blackjack.lua" type="server" />
+    <script src="s_blackjack_functions.lua" type="server" />
+    <script src="s_blackjack_admin.lua" type="server" />
+	
+	<file src="shader.fx"/>
+	
+	<file src="files/blackjacktable.dff"/>
+	
+	<file src="files/images/back.png"/>
+	
+	<file src="files/images/table3tex1.png"/>
+	<file src="files/images/table3tex2.png"/>
+	<file src="files/images/table3tex3.png"/>
+	<file src="files/images/table2tex3.png"/>
+	
+<file src="files/images/as_de_treboles.png"/> <!-- ace_of_clubs -->
+<file src="files/images/rey_de_treboles.png"/> <!-- king_of_clubs -->
+<file src="files/images/sota_de_treboles.png"/> <!-- jack_of_clubs -->
+<file src="files/images/reina_de_treboles.png"/> <!-- queen_of_clubs -->
+<file src="files/images/2_de_treboles.png"/> <!-- 2_of_clubs -->
+<file src="files/images/3_de_treboles.png"/> <!-- 3_of_clubs -->
+<file src="files/images/4_de_treboles.png"/> <!-- 4_of_clubs -->
+<file src="files/images/5_de_treboles.png"/> <!-- 5_of_clubs -->
+<file src="files/images/6_de_treboles.png"/> <!-- 6_of_clubs -->
+<file src="files/images/7_de_treboles.png"/> <!-- 7_of_clubs -->
+<file src="files/images/8_de_treboles.png"/> <!-- 8_of_clubs -->
+<file src="files/images/9_de_treboles.png"/> <!-- 9_of_clubs -->
+<file src="files/images/10_de_treboles.png"/> <!-- 10_of_clubs -->
+
+<file src="files/images/as_de_corazones.png"/> <!-- ace_of_hearts -->
+<file src="files/images/rey_de_corazones.png"/> <!-- king_of_hearts -->
+<file src="files/images/sota_de_corazones.png"/> <!-- jack_of_hearts -->
+<file src="files/images/reina_de_corazones.png"/> <!-- queen_of_hearts -->
+<file src="files/images/2_de_corazones.png"/> <!-- 2_of_hearts -->
+<file src="files/images/3_de_corazones.png"/> <!-- 3_of_hearts -->
+<file src="files/images/4_de_corazones.png"/> <!-- 4_of_hearts -->
+<file src="files/images/5_de_corazones.png"/> <!-- 5_of_hearts -->
+<file src="files/images/6_de_corazones.png"/> <!-- 6_of_hearts -->
+<file src="files/images/7_de_corazones.png"/> <!-- 7_of_hearts -->
+<file src="files/images/8_de_corazones.png"/> <!-- 8_of_hearts -->
+<file src="files/images/9_de_corazones.png"/> <!-- 9_of_hearts -->
+<file src="files/images/10_de_corazones.png"/> <!-- 10_of_hearts -->
+
+<file src="files/images/as_de_espadas.png"/> <!-- ace_of_spades -->
+<file src="files/images/rey_de_espadas.png"/> <!-- king_of_spades -->
+<file src="files/images/sota_de_espadas.png"/> <!-- jack_of_spades -->
+<file src="files/images/reina_de_espadas.png"/> <!-- queen_of_spades -->
+<file src="files/images/2_de_espadas.png"/> <!-- 2_of_spades -->
+<file src="files/images/3_de_espadas.png"/> <!-- 3_of_spades -->
+<file src="files/images/4_de_espadas.png"/> <!-- 4_of_spades -->
+<file src="files/images/5_de_espadas.png"/> <!-- 5_of_spades -->
+<file src="files/images/6_de_espadas.png"/> <!-- 6_of_spades -->
+<file src="files/images/7_de_espadas.png"/> <!-- 7_of_spades -->
+<file src="files/images/8_de_espadas.png"/> <!-- 8_of_spades -->
+<file src="files/images/9_de_espadas.png"/> <!-- 9_of_spades -->
+<file src="files/images/10_de_espadas.png"/> <!-- 10_of_spades -->
+
+<file src="files/images/as_de_diamantes.png"/> <!-- ace_of_diamonds -->
+<file src="files/images/rey_de_diamantes.png"/> <!-- king_of_diamonds -->
+<file src="files/images/sota_de_diamantes.png"/> <!-- jack_of_diamonds -->
+<file src="files/images/reina_de_diamantes.png"/> <!-- queen_of_diamonds -->
+<file src="files/images/2_de_diamantes.png"/> <!-- 2_of_diamonds -->
+<file src="files/images/3_de_diamantes.png"/> <!-- 3_of_diamonds -->
+<file src="files/images/4_de_diamantes.png"/> <!-- 4_of_diamonds -->
+<file src="files/images/5_de_diamantes.png"/> <!-- 5_of_diamonds -->
+<file src="files/images/6_de_diamantes.png"/> <!-- 6_of_diamonds -->
+<file src="files/images/7_de_diamantes.png"/> <!-- 7_of_diamonds -->
+<file src="files/images/8_de_diamantes.png"/> <!-- 8_of_diamonds -->
+<file src="files/images/9_de_diamantes.png"/> <!-- 9_of_diamonds -->
+<file src="files/images/10_de_diamantes.png"/> <!-- 10_of_diamonds -->
+</meta>

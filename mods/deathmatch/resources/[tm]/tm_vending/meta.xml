@@ -1,0 +1,14 @@
+<meta>
+	<info author="TMTMTL" type="script" description="Vending System"/>
+
+	<script src="g_vending_machines.lua" type="shared" cache="false"/>
+	<export function="getVendingMachineName" type="shared"/>
+	
+	<script src="c_vending_machines.lua" type="client" cache="false"/>
+	<script src="s_vending_machines.lua" type="server"/>
+	
+	<file src="files/preview.png"/>
+	<file src="files/vendingbutton.png"/>
+	<file src="files/vending.mp3"/>
+	<file src="files/water.mp3"/>
+</meta>

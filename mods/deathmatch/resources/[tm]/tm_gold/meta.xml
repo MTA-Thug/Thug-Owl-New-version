@@ -1,0 +1,9 @@
+<meta>
+	<info author="TMTMTL" type="script" description="Gold System"/>
+
+	<script src="c_gold_exchange.lua" type="client" cache="false" />
+	<script src="g_gold_exchange.lua" type="shared" cache="false" />
+	<script src="s_gold_exchange.lua" type="server" />
+	
+	<min_mta_version server="1.5.9-9.21244.0"></min_mta_version>
+</meta>

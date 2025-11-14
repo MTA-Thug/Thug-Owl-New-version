@@ -1,0 +1,9 @@
+<meta>
+	<info author="TMTMTL" type="script" description="TM Cursor Test"/>
+
+	<script src="c_cursor.lua" type="client" cache="false"/>
+	<export function="getHoverElement" type="client"/>
+	
+	<file src="files/arrow.png"/>
+	<file src="files/click.png"/>
+</meta>

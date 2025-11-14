@@ -1,0 +1,52 @@
+<meta>
+	<min_mta_version client="1.5.5-9.14060"></min_mta_version>
+	
+	<script src="c_drag_times.lua" type="client" cache="false"/>
+	<script src="c_drag_mods.lua" type="client" cache="false"/>
+	<script src="c_drag.lua" type="client" cache="false"/>
+	<script src="g_drag.lua" type="shared" cache="false"/>
+	<script src="c_drag_ticket.lua" type="client" cache="false"/>
+	<script src="s_drag.lua" type="server"/>
+	<script src="s_drag_ticket.lua" type="server"/>
+	
+	<file src="images/ticket.png"/>
+	<file src="fonts/merchant-copy.ttf"/>
+
+	<file src="shaders/lightshader.fx"/>
+	<file src="shaders/texshader.fx"/>
+	<file src="shaders/lcdfont.ttf"/>
+	
+	<file src="sounds/honk.mp3"/>
+	<file src="sounds/dq.mp3"/>
+	<file src="sounds/go.mp3"/>
+	
+	<file src="lights/redlight.png"/>
+	<file src="lights/greenlight.png"/>
+	<file src="lights/orangelight.png"/>
+	<file src="lights/stagelight.png"/>
+	<file src="lights/prestagelight.png"/>
+	
+	<file src="mods/lightsleft.dff"/>
+	<file src="mods/lightsleft.col"/>
+	<file src="mods/lightsright.dff"/>
+	<file src="mods/lightsright.col"/>
+	<file src="mods/lightstree.dff"/>
+	<file src="mods/lightstree.col"/>
+	<file src="mods/lights.txd"/>
+	
+	<file src="mods/cuntwland17_de.txd"/>
+	<file src="mods/cuntwland17_de.dff"/>
+	<file src="mods/cuntwland17_de.col"/>
+	
+	<file src="mods/cuntwland22b.txd"/>
+	<file src="mods/cuntwland22b.dff"/>
+	<file src="mods/cuntwland22b.col"/>
+	
+	<file src="mods/cuntwland21b.txd"/>
+	<file src="mods/cuntwland21b.dff"/>
+	<file src="mods/cuntwland21b.col"/>
+	
+	<file src="mods/cuntwland16b.txd"/>
+	<file src="mods/cuntwland16b.dff"/>
+	<file src="mods/cuntwland16b.col"/>
+</meta>

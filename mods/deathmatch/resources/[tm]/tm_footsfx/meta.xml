@@ -1,0 +1,64 @@
+<meta>
+	<info author="TMTMTL" type="script" description="New Footstep SFX"/>
+	
+	<script src="g_fsfx.lua" type="shared" cache="false"/>
+	<script src="c_fsfx.lua" type="client" cache="false"/>
+
+	<file src="sounds/grass/0.ogg"/>
+	<file src="sounds/grass/1.ogg"/>
+	<file src="sounds/grass/2.ogg"/>
+	<file src="sounds/grass/3.ogg"/>
+	<file src="sounds/grass/4.ogg"/>
+	<file src="sounds/grass/5.ogg"/>
+	<file src="sounds/grass/6.ogg"/>
+	<file src="sounds/grass/7.ogg"/>
+	<file src="sounds/grass/8.ogg"/>
+	
+	<file src="sounds/gravel/0.ogg"/>
+	<file src="sounds/gravel/1.ogg"/>
+	<file src="sounds/gravel/2.ogg"/>
+	<file src="sounds/gravel/3.ogg"/>
+	<file src="sounds/gravel/4.ogg"/>
+	<file src="sounds/gravel/5.ogg"/>
+	<file src="sounds/gravel/6.ogg"/>
+	<file src="sounds/gravel/7.ogg"/>
+	<file src="sounds/gravel/8.ogg"/>
+	<file src="sounds/gravel/9.ogg"/>
+	
+	<file src="sounds/metal/0.ogg"/>
+	<file src="sounds/metal/1.ogg"/>
+	<file src="sounds/metal/2.ogg"/>
+	<file src="sounds/metal/3.ogg"/>
+	<file src="sounds/metal/4.ogg"/>
+	<file src="sounds/metal/5.ogg"/>
+	<file src="sounds/metal/6.ogg"/>
+	<file src="sounds/metal/7.ogg"/>
+	
+	<file src="sounds/tile/0.ogg"/>
+	<file src="sounds/tile/1.ogg"/>
+	<file src="sounds/tile/2.ogg"/>
+	<file src="sounds/tile/3.ogg"/>
+	<file src="sounds/tile/4.ogg"/>
+	<file src="sounds/tile/5.ogg"/>
+	<file src="sounds/tile/6.ogg"/>
+	<file src="sounds/tile/7.ogg"/>
+	<file src="sounds/tile/8.ogg"/>
+	
+	<file src="sounds/water/0.ogg"/>
+	<file src="sounds/water/1.ogg"/>
+	<file src="sounds/water/2.ogg"/>
+	<file src="sounds/water/3.ogg"/>
+	<file src="sounds/water/4.ogg"/>
+	
+	<file src="sounds/wood/0.ogg"/>
+	<file src="sounds/wood/1.ogg"/>
+	<file src="sounds/wood/2.ogg"/>
+	<file src="sounds/wood/3.ogg"/>
+	<file src="sounds/wood/4.ogg"/>
+	<file src="sounds/wood/5.ogg"/>
+	<file src="sounds/wood/6.ogg"/>
+	<file src="sounds/wood/7.ogg"/>
+	<file src="sounds/wood/8.ogg"/>
+	
+	<min_mta_version client="1.3.1-9.04939" server="1.3.1" />
+</meta>

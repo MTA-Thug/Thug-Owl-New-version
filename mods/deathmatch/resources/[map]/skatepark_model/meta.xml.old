@@ -1,0 +1,20 @@
+<meta>
+	
+	<script src="replace.lua" type="client" cache="false"/>
+	
+	
+	<file src="models/skatepark.dff" cache="false"/>
+	<file src="models/skatepark.col" />
+	<file src="models/skatepark.txd" cache="false"/>
+	
+	<file src="models/skatepark_fence.dff" />
+	<file src="models/skatepark_fence.col" />
+	
+	<file src="models/skatepark_graffiti.dff" />
+	<file src="models/skatepark_graffiti.col" />
+	
+	<map src="skatepark_map.map" dimension="0"></map>
+	<script src="mapEditorScriptingExtension_s.lua" type="server"></script>
+    <script src="mapEditorScriptingExtension_c.lua" type="client" validate="false"></script>
+	
+</meta>

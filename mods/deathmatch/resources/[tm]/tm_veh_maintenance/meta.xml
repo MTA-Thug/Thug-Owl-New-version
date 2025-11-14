@@ -1,0 +1,229 @@
+<meta>
+	<script src="g_veh_maintenance_simple.lua" type="shared" cache="false"/>
+	<script src="g_veh_maintenance_advanced.lua" type="shared" cache="false"/>
+	<script src="g_veh_maintenance_functions.lua" type="shared" cache="false"/>
+	
+	<script src="c_veh_maintenance.lua" type="client" cache="false"/>
+	
+	<script src="c_veh_maintenance_shop.lua" type="client" cache="false"/>
+	<script src="s_veh_maintenance_shop.lua" type="server"/>
+	
+	<export function="isVehicleOnRamp" type="shared"/>
+	<export function="stopEngineStart" type="shared"/>
+	<export function="getToolInfo" type="shared"/>
+	<export function="getMaintenanceImage" type="shared"/>
+	<export function="getRepairPartInfo" type="shared"/>
+	<export function="getReplacePartInfo" type="shared"/>
+	<export function="createDefaultMaintenanceTable" type="shared"/>
+	
+    <script src="s_veh_maintenance.lua" type="server"/>
+	<export function="loadVehicleMaintenance" type="server"/>
+	<export function="saveVehicleMaintenance" type="server"/>
+	
+	<file src="images/none.png" />
+	<file src="images/bg.png" />
+	<file src="images/shopbg.png" />
+	<file src="images/Replacements/1.png" />
+	<file src="images/Replacements/2.png" />
+	<file src="images/Replacements/3.png" />
+	<file src="images/Replacements/4.png" />
+	<file src="images/Replacements/5.png" />
+	<file src="images/Replacements/6.png" />
+	<file src="images/Replacements/7.png" />
+	<file src="images/Replacements/8.png" />
+	<file src="images/Replacements/9.png" />
+	<file src="images/Replacements/10.png" />
+	<file src="images/Replacements/11.png" />
+	<file src="images/Replacements/12.png" />
+	<file src="images/Replacements/13.png" />
+	<file src="images/Replacements/14.png" />
+	<file src="images/Replacements/15.png" />
+	<file src="images/Replacements/16.png" />
+	<file src="images/Replacements/17.png" />
+	<file src="images/Replacements/18.png" />
+	<file src="images/Replacements/19.png" />
+	<file src="images/Replacements/20.png" />
+	<file src="images/Replacements/21.png" />
+	<file src="images/Replacements/22.png" />
+	<file src="images/Replacements/23.png" />
+	<file src="images/Replacements/24.png" />
+	<file src="images/Replacements/25.png" />
+	<file src="images/Replacements/26.png" />
+	<file src="images/Replacements/27.png" />
+	<file src="images/Replacements/28.png" />
+	<file src="images/Replacements/29.png" />
+	<file src="images/Replacements/30.png" />
+	<file src="images/Replacements/31.png" />
+	<file src="images/Replacements/32.png" />
+	<file src="images/Replacements/33.png" />
+	<file src="images/Replacements/34.png" />
+	<file src="images/Replacements/35.png" />
+	<file src="images/Replacements/36.png" />
+	<file src="images/Replacements/37.png" />
+	<file src="images/Replacements/38.png" />
+	<file src="images/Replacements/39.png" />
+	<file src="images/Replacements/40.png" />
+	<file src="images/Replacements/41.png" />
+	<file src="images/Replacements/42.png" />
+	<file src="images/Replacements/43.png" />
+	<file src="images/Replacements/44.png" />
+	<file src="images/Replacements/45.png" />
+	<file src="images/Replacements/46.png" />
+	<file src="images/Replacements/47.png" />
+	<file src="images/Replacements/48.png" />
+	<file src="images/Replacements/49.png" />
+	<file src="images/Replacements/50.png" />
+	<file src="images/Replacements/51.png" />
+	<file src="images/Replacements/52.png" />
+	
+	
+	<file src="images/Automobile/1.png" />
+	<file src="images/Automobile/2.png" />
+	<file src="images/Automobile/3.png" />
+	<file src="images/Automobile/4.png" />
+	<file src="images/Automobile/5.png" />
+	<file src="images/Automobile/6.png" />
+	<file src="images/Automobile/7.png" />
+	<file src="images/Automobile/8.png" />
+	<file src="images/Automobile/9.png" />
+	<file src="images/Automobile/10.png" />
+	<file src="images/Automobile/11.png" />
+	<file src="images/Automobile/12.png" />
+	<file src="images/Automobile/13.png" />
+	<file src="images/Automobile/14.png" />
+	<file src="images/Automobile/15.png" />
+	
+	<file src="images/Bike/1.png" />
+	<file src="images/Bike/2.png" />
+	<file src="images/Bike/3.png" />
+	<file src="images/Bike/4.png" />
+	<file src="images/Bike/5.png" />
+	<file src="images/Bike/6.png" />
+	<file src="images/Bike/7.png" />
+	<file src="images/Bike/8.png" />
+	<file src="images/Bike/9.png" />
+	<file src="images/Bike/10.png" />
+	<file src="images/Bike/11.png" />
+	<file src="images/Bike/12.png" />
+	<file src="images/Bike/13.png" />
+	
+	
+	<file src="images/Boat/1.png" />
+	<file src="images/Boat/2.png" />
+	<file src="images/Boat/3.png" />
+	<file src="images/Boat/4.png" />
+	<file src="images/Boat/5.png" />
+	<file src="images/Boat/6.png" />
+	<file src="images/Boat/7.png" />
+	<file src="images/Boat/8.png" />
+	<file src="images/Boat/9.png" />
+	
+	<file src="images/Helicopter/1.png" />
+	<file src="images/Helicopter/2.png" />
+	<file src="images/Helicopter/3.png" />
+	<file src="images/Helicopter/4.png" />
+	<file src="images/Helicopter/5.png" />
+	<file src="images/Helicopter/6.png" />
+	<file src="images/Helicopter/7.png" />
+	<file src="images/Helicopter/7.png" />
+	
+	<file src="images/Plane/1.png" />
+	<file src="images/Plane/2.png" />
+	<file src="images/Plane/3.png" />
+	<file src="images/Plane/4.png" />
+	<file src="images/Plane/5.png" />
+	
+	
+	<file src="images/Automovil/1.png" />
+	<file src="images/Automovil/2.png" />
+	<file src="images/Automovil/3.png" />
+	<file src="images/Automovil/4.png" />
+	<file src="images/Automovil/5.png" />
+	<file src="images/Automovil/6.png" />
+	<file src="images/Automovil/7.png" />
+	<file src="images/Automovil/8.png" />
+	<file src="images/Automovil/9.png" />
+	<file src="images/Automovil/10.png" />
+	<file src="images/Automovil/11.png" />
+	<file src="images/Automovil/12.png" />
+	<file src="images/Automovil/13.png" />
+	<file src="images/Automovil/14.png" />
+	<file src="images/Automovil/15.png" />
+	
+	<file src="images/Motocicleta/1.png" />
+	<file src="images/Motocicleta/2.png" />
+	<file src="images/Motocicleta/3.png" />
+	<file src="images/Motocicleta/4.png" />
+	<file src="images/Motocicleta/5.png" />
+	<file src="images/Motocicleta/6.png" />
+	<file src="images/Motocicleta/7.png" />
+	<file src="images/Motocicleta/8.png" />
+	<file src="images/Motocicleta/9.png" />
+	<file src="images/Motocicleta/10.png" />
+	<file src="images/Motocicleta/11.png" />
+	<file src="images/Motocicleta/12.png" />
+	<file src="images/Motocicleta/13.png" />
+	
+	<file src="images/Quad/1.png" />
+	<file src="images/Quad/2.png" />
+	<file src="images/Quad/3.png" />
+	<file src="images/Quad/4.png" />
+	<file src="images/Quad/5.png" />
+	<file src="images/Quad/6.png" />
+	<file src="images/Quad/7.png" />
+	<file src="images/Quad/8.png" />
+	<file src="images/Quad/9.png" />
+	<file src="images/Quad/10.png" />
+	<file src="images/Quad/11.png" />
+	<file src="images/Quad/12.png" />
+	<file src="images/Quad/13.png" />
+	
+	<file src="images/Barco/1.png" />
+	<file src="images/Barco/2.png" />
+	<file src="images/Barco/3.png" />
+	<file src="images/Barco/4.png" />
+	<file src="images/Barco/5.png" />
+	<file src="images/Barco/6.png" />
+	<file src="images/Barco/7.png" />
+	<file src="images/Barco/8.png" />
+	<file src="images/Barco/9.png" />
+	
+	<file src="images/Helicoptero/1.png" />
+	<file src="images/Helicoptero/2.png" />
+	<file src="images/Helicoptero/3.png" />
+	<file src="images/Helicoptero/4.png" />
+	<file src="images/Helicoptero/5.png" />
+	<file src="images/Helicoptero/6.png" />
+	<file src="images/Helicoptero/7.png" />
+	<file src="images/Helicoptero/7.png" />
+	
+	<file src="images/Avion/1.png" />
+	<file src="images/Avion/2.png" />
+	<file src="images/Avion/3.png" />
+	<file src="images/Avion/4.png" />
+	<file src="images/Avion/5.png" />
+	
+	<file src="images/Tools/1.png" />
+	<file src="images/Tools/2.png" />
+	<file src="images/Tools/3.png" />
+	<file src="images/Tools/4.png" />
+	<file src="images/Tools/5.png" />
+	<file src="images/Tools/6.png" />
+	<file src="images/Tools/7.png" />
+	<file src="images/Tools/8.png" />
+	<file src="images/Tools/9.png" />
+	
+	<file src="images/Repairs/1.png" />
+	<file src="images/Repairs/2.png" />
+	<file src="images/Repairs/3.png" />
+	<file src="images/Repairs/4.png" />
+	<file src="images/Repairs/5.png" />
+	<file src="images/Repairs/6.png" />
+	<file src="images/Repairs/7.png" />
+	<file src="images/Repairs/8.png" />
+	<file src="images/Repairs/9.png" />
+	<file src="images/Repairs/10.png" />
+
+    <file src="sounds/ratchet.mp3" />
+    <file src="sounds/wrench.mp3" />
+</meta>

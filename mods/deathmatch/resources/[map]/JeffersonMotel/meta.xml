@@ -1,0 +1,7 @@
+<meta>
+	<script src="client.lua" type="client"/>
+
+	<file src="motel.dff" />
+	<file src="motel.col" />
+	<file src="motel.txd" />
+</meta>

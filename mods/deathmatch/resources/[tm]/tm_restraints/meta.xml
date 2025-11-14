@@ -1,0 +1,9 @@
+<meta>
+    
+    <info author="TMTMTL" name="Restraints" description="" version="1.0" type="script" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+    
+	<script type="shared" src="g_restraints.lua" cache="false" />
+    <script type="server" src="s_restraints.lua" />
+    <script type="client" src="c_restraints.lua" cache="false" />
+</meta>

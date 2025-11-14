@@ -1,0 +1,122 @@
+<meta>
+	<info author="TMTMTL" type="script" description="New HUD Script"/>
+	
+	<script src="s_nametags.lua" type="server"/>
+	<script src="c_nametags.lua" type="client" cache="false"/>
+	
+	<script src="g_hud.lua" type="shared" cache="false"/>
+	<script src="c_hud.lua" type="client" cache="false"/>
+	
+	<export function="isActive" type="client"/>
+	
+	<file src="fonts/controlfont.ttf"/>
+	
+	<file src="images/droparrow.png"/>
+	
+	<file src="images/stamina.png"/>
+	<file src="images/oxygen.png"/>
+	<file src="images/armour.png"/>
+	<file src="images/health.png"/>
+	<file src="images/food.png"/>
+	<file src="images/drink.png"/>
+	
+	<file src="images/hud/uat_on.png"/>
+	<file src="images/hud/uat_off.png"/>
+	<file src="images/hud/reportpanel_on.png"/>
+	<file src="images/hud/togpm.png"/>
+	<file src="images/hud/opm.png"/>
+	<file src="images/hud/ads.png"/>
+	<file src="images/hud/health2.png"/>
+	<file src="images/hud/armour2.png"/>
+	<file src="images/hud/cigarette.png"/>
+	<file src="images/hud/blindfold.png"/>
+	<file src="images/hud/togad.png"/>
+	<file src="images/hud/handcuffs.png"/>
+	<file src="images/hud/hide_username.png"/>
+	<file src="images/hud/hidden_scoreboard.png"/>
+	<file src="images/hud/head_turning.png"/>
+	<file src="images/hud/walkingstyle.png"/>
+	<file src="images/hud/togdon.png"/>
+	<file src="images/hud/owl_noti.png"/>
+	
+	<script src="g_minimap.lua" type="shared" cache="false"/>
+	<script src="c_minimap.lua" type="client" cache="false" />
+	
+	<file src="images/map.png" />
+	<file src="images/arrow.png" />
+	
+	<file src="images/blips/north.png" />
+	<file src="images/blips/player.png" />
+	<file src="images/blips/tuning.png" />
+	<file src="images/blips/target.png" />
+	<file src="images/blips/airport.png" />
+	
+    <file src="images/blips/0.png" type="client"></file>
+    <file src="images/blips/1.png" type="client"></file>
+    <file src="images/blips/2.png" type="client"></file>
+    <file src="images/blips/3.png" type="client"></file>
+    <file src="images/blips/4.png" type="client"></file>
+    <file src="images/blips/5.png" type="client"></file>
+    <file src="images/blips/6.png" type="client"></file>
+    <file src="images/blips/7.png" type="client"></file>
+    <file src="images/blips/8.png" type="client"></file>
+    <file src="images/blips/9.png" type="client"></file>
+    <file src="images/blips/10.png" type="client"></file>
+    <file src="images/blips/11.png" type="client"></file>
+    <file src="images/blips/12.png" type="client"></file>
+    <file src="images/blips/13.png" type="client"></file>
+    <file src="images/blips/14.png" type="client"></file>
+    <file src="images/blips/15.png" type="client"></file>
+    <file src="images/blips/16.png" type="client"></file>
+    <file src="images/blips/17.png" type="client"></file>
+    <file src="images/blips/18.png" type="client"></file>
+    <file src="images/blips/19.png" type="client"></file>
+    <file src="images/blips/20.png" type="client"></file>
+    <file src="images/blips/21.png" type="client"></file>
+    <file src="images/blips/22.png" type="client"></file>
+    <file src="images/blips/23.png" type="client"></file>
+    <file src="images/blips/24.png" type="client"></file>
+    <file src="images/blips/25.png" type="client"></file>
+    <file src="images/blips/26.png" type="client"></file>
+    <file src="images/blips/27.png" type="client"></file>
+    <file src="images/blips/28.png" type="client"></file>
+    <file src="images/blips/29.png" type="client"></file>
+    <file src="images/blips/30.png" type="client"></file>
+    <file src="images/blips/31.png" type="client"></file>
+    <file src="images/blips/32.png" type="client"></file>
+    <file src="images/blips/33.png" type="client"></file>
+    <file src="images/blips/34.png" type="client"></file>
+    <file src="images/blips/35.png" type="client"></file>
+    <file src="images/blips/36.png" type="client"></file>
+    <file src="images/blips/37.png" type="client"></file>
+    <file src="images/blips/38.png" type="client"></file>
+    <file src="images/blips/39.png" type="client"></file>
+    <file src="images/blips/40.png" type="client"></file>
+    <file src="images/blips/41.png" type="client"></file>
+    <file src="images/blips/42.png" type="client"></file>
+    <file src="images/blips/43.png" type="client"></file>
+    <file src="images/blips/44.png" type="client"></file>
+    <file src="images/blips/45.png" type="client"></file>
+    <file src="images/blips/46.png" type="client"></file>
+    <file src="images/blips/47.png" type="client"></file>
+    <file src="images/blips/48.png" type="client"></file>
+    <file src="images/blips/49.png" type="client"></file>
+    <file src="images/blips/50.png" type="client"></file>
+    <file src="images/blips/51.png" type="client"></file>
+    <file src="images/blips/52.png" type="client"></file>
+    <file src="images/blips/53.png" type="client"></file>
+    <file src="images/blips/54.png" type="client"></file>
+    <file src="images/blips/55.png" type="client"></file>
+    <file src="images/blips/56.png" type="client"></file>
+    <file src="images/blips/57.png" type="client"></file>
+    <file src="images/blips/58.png" type="client"></file>
+    <file src="images/blips/59.png" type="client"></file>
+    <file src="images/blips/60.png" type="client"></file>
+    <file src="images/blips/61.png" type="client"></file>
+    <file src="images/blips/62.png" type="client"></file>
+    <file src="images/blips/63.png" type="client"></file>
+	
+	<file src="fonts/icons.ttf" />
+	
+	<export function="getMinimapState" type="client" />
+</meta>

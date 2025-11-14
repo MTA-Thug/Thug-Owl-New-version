@@ -1,0 +1,8 @@
+<meta>
+	<info author="thefox" version="1.0.0" type="script" name="" description="" showInResourceBrowser="true" />
+	<script src="reemplazar.lua" type="client" />  
+	<file src="autos/*.txd" />
+	<file src="autos/*.dff" /> 
+	<file src="skins/*.txd" />
+	<file src="skins/*.dff" /> 
+</meta>

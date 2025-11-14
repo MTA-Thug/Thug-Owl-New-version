@@ -1,0 +1,15 @@
+<meta>
+	<script src="g_bumper.lua" type="shared" cache="false"/>
+	
+	<script src="c_bumper.lua" type="client" cache="false"/>
+	<script src="s_bumper.lua" type="server"/>
+	
+	<file src="files/bumper.dff"/>
+	<file src="files/bumper.txd"/>
+	
+	<file src="files/bumperarena.dff"/>
+	<file src="files/bumperarena.txd"/>
+	<file src="files/bumperarena.col"/>
+
+	<min_mta_version client="1.5.8-9.20979"></min_mta_version>
+</meta>

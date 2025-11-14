@@ -1,0 +1,25 @@
+<meta>
+    <info type="script" version="0.1.0" />
+    <min_mta_version client="1.5.5-9.14060"></min_mta_version>
+    
+    <!-- gym system -->
+	<script src="g_gym.lua" type="shared" />
+    <script src="s_gym.lua" type="server" />
+    <script src="s_gym_load.lua" type="server" />
+    <script src="c_gym_hud.lua" type="client" />
+    <script src="c_gym_mods.lua" type="client" />
+    <script src="c_gym.lua" type="client" />
+	
+	<file src="files/bench.mp3"/>
+	<file src="files/bike.mp3"/>
+	<file src="files/treadmill.mp3"/>
+	
+	<file src="files/genintint_gym.txd"/>
+	<file src="files/gym_bike.dff"/>
+	<file src="files/gym_weights.txd"/>
+	<file src="files/kmb_bpress.dff"/>
+	<file src="files/kmb_dumbbell.dff"/>
+	<file src="files/kmb_dumbbell2.dff"/>
+	<file src="files/kmb_dumbbell_l.dff"/>
+	<file src="files/kmb_dumbbell_r.dff"/>
+</meta>

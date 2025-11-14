@@ -1,0 +1,9 @@
+<meta>
+	<info author="TM" type="script"/>
+	
+	<script src='g_crosshair.lua' type='client'/>
+	<script src='c_crosshair.lua' type='client'/>
+	
+	<file src='images/crosshair.png'/>
+	<file src='images/hitmarker.png'/>
+</meta>

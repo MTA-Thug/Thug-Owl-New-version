@@ -1,0 +1,24 @@
+<meta>
+	<min_mta_version client="1.5.5-9.14060"></min_mta_version>
+	
+	<script src="g_balloons.lua" type="shared" cache="false"/>
+	<script src="c_balloons.lua" type="client" cache="false"/>
+	<script src="s_balloons.lua" type="server"/>
+	
+	<file src="files/balloon.dff" type="client" cache="false"/>
+	<file src="files/balloon.txd" type="client" cache="false"/>
+	
+	<export function="removeAllPlayerBalloons" type="server"/>
+
+	<file src="files/shader.fx" type="client" cache="false"/>
+<file src="files/Rojo.png" type="client" cache="false"/>
+<file src="files/Azul.png" type="client" cache="false"/>
+<file src="files/Verde.png" type="client" cache="false"/>
+<file src="files/Negro.png" type="client" cache="false"/>
+<file src="files/Rosa.png" type="client" cache="false"/>
+<file src="files/Amarillo.png" type="client" cache="false"/>
+<file src="files/Naranja.png" type="client" cache="false"/>
+<file src="files/Morado.png" type="client" cache="false"/>
+<file src="files/Blanco.png" type="client" cache="false"/>
+
+</meta>

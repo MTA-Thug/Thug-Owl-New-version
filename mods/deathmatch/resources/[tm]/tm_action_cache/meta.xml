@@ -1,0 +1,9 @@
+<meta>
+    <info author="TMTMTL" type="script" description="Action Cache"/>
+
+	<script src="s_action_cache.lua" type="server" cache="false"/>
+	
+	<export function="addUsernameToCache" type="server"/>
+	<export function="isUsernameInCache" type="server"/>
+	<export function="runCache" type="server"/>
+</meta>

@@ -1,0 +1,27 @@
+<meta>
+    <script src="World/Santa-Maria-Path/c_path.lua" type="client" cache="false" />
+    <map src="World/Santa-Maria-Path/remove.map" dimension="0"></map>
+    <file src="World/Santa-Maria-Path/files/path.dff" cache="false" />
+    <file src="World/Santa-Maria-Path/files/path.txd" />
+    <file src="World/Santa-Maria-Path/files/path.col" cache="false" />
+    <file src="World/Santa-Maria-Path/files/trees.dff" cache="false" />
+    <file src="World/Santa-Maria-Path/files/trees.txd" />
+    <file src="World/Santa-Maria-Path/files/trees.col" cache="false" />
+    
+    <script src="World/Santa-Maria-Skatepark/c_skatepark.lua" type="client" cache="false" />
+    <file src="World/Santa-Maria-Skatepark/files/col.col" cache="false" />
+    <file src="World/Santa-Maria-Skatepark/files/Beach02_LAw2.dff" cache="false" />
+    <file src="World/Santa-Maria-Skatepark/files/santamonicalaw2.txd" cache="false" />
+    <file src="World/lighthouse/lawland2.txd" cache="false" />
+    <file src="World/lighthouse/sanpedlithus_LAw2.dff" cache="false" />
+    <file src="World/lighthouse/law2_3.col" cache="false" />
+    
+    <file src="World/BaitShop/cuntwland49b.col" cache="false" />
+    <file src="World/BaitShop/cuntwland49b.txd" cache="false" />
+    <file src="World/BaitShop/cuntwland49b.dff" cache="false" />
+    <script src="World/BaitShop/c_baitshop.lua" type="client" cache="false" />
+
+    <script src="Fixes/Fixes.lua" type="server" />
+
+    <min_mta_version server="1.5.8-9.20957"></min_mta_version>
+</meta>

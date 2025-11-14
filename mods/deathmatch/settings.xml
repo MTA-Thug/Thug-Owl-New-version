@@ -1,0 +1,25 @@
+<settings>
+    <setting name="@mysql.production_server" value="1" />
+    <!-- 1 = Live server 0 = Local/Dev server -->
+    
+    <!-- MySQL -->
+    <setting name="@mysql.socket" value="unix_socket=/var/run/mysqld/mysqld.sock" />
+    <!-- MTA DB -->
+    <setting name="@mysql.database" value="s3_hispanosroleplay" />
+    <setting name="@mysql.username" value="u3_PXMfyu3wrZ" />
+    <setting name="@mysql.password" value="oNdMh9bs4gNuuwUXlQd^=b6k" />
+    <setting name="@mysql.hostname" value="102.129.137.235" />
+    <setting name="@mysql.port" value="3306" />
+    
+    <setting name="admin.ip2cUpdateTime" value="[1645892295]"></setting>
+    
+    <setting name="@mysql.core_database" value="hispanos_foro" />
+    <setting name="@mysql.core_username" value="hispanos_rpforo" />
+    <setting name="@mysql.core_password" value="hispanosrp3030" />
+    <setting name="@mysql.core_hostname" value="172.67.150.165" />
+    <setting name="@mysql.core_port" value="3306" />
+    
+    <setting name="item-texture.imgurClient" value="aa127c67410153f"></setting>
+    <setting name="tm_veh_uploader.vehidstart" value="[90001]"></setting>
+    <setting name="tm_skin_uploader.idstart" value="[40000]"></setting>
+</settings>

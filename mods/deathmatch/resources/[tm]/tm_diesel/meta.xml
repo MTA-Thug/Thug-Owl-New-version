@@ -1,0 +1,9 @@
+<meta>
+    <info author="The Man The Myth The Legend" type="script" version="1.0" name="Diesel Smoke" />
+    
+	<min_mta_version client="1.5.8-9.20797"></min_mta_version>
+    
+	<oop>true</oop>
+   
+   <script src="c_diesel_smoke.lua" type="client" cache="false"/>
+</meta>

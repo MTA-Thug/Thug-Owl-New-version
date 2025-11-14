@@ -1,0 +1,15 @@
+<meta>
+    <info author="TMTMTL" type="script" description="Winch Resource" />
+    <min_mta_version client="1.5.5-9.14060"></min_mta_version>
+    
+    <file src="files/cable.png" type="client" protected="true" />
+
+    <file src="files/winch.mp3" type="client" protected="true" />
+	
+    <script src="c_winch.lua" type="client" protected="true" cache="false" />
+	<script src="s_winch.lua" type="server" protected="true" />
+    <script src="g_winch.lua" type="shared" protected="true" cache="false"/>
+	
+	<script src="c_towrope.lua" type="client" protected="true" />
+    <script src="s_towrope.lua" type="server" protected="true" />
+</meta>

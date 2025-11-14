@@ -1,0 +1,16 @@
+<meta>
+    <info type="script" description="Marijuana Farming" version="2.5" name="TMTMTL"></info>
+	
+	<file src="files/texreplace.fx" />
+	
+	<file src="files/buddead.png" />
+	<file src="files/leafdead.png" />
+	
+	<file src="files/spray.mp3" />
+	
+    <script src="c_marijuana.lua"  type="client" cache="false"/>
+    <script src="g_marijuana.lua"  type="shared" cache="false"/>
+    <script src="s_marijuana.lua" type="server"/>
+	
+	<export function="createMarijuanaPlant" type="server"/>
+</meta>

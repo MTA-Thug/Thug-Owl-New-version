@@ -1,0 +1,9 @@
+<meta>
+	<script src="c_bball.lua" type="client" />
+	<script src="c_bball_hud.lua" type="client" />
+	<script src="c_bball_anim.lua" type="client" />
+	<script src="g_bball.lua" type="shared" />
+	<script src="s_bball.lua" type="server" />
+	
+	<min_mta_version client="1.5.8-9.20704"></min_mta_version>
+</meta>

@@ -1,0 +1,53 @@
+<meta>
+    <info author="Maxime - OwlGaming MTA Server Development Team" type="script" description="Account System" />
+
+	<script src="g_events.lua" type="shared" />
+	
+	<script src="new-login-panel/c_login_intro.lua" type="client" cache="false"/>
+	<script src="new-login-panel/c_login.lua" type="client" cache="false"/>
+	<script src="new-login-panel/s_login.lua" type="server"/>
+	<script src="new-login-panel/c_characters.lua" type="client" cache="false"/>
+	<script src="new-login-panel/s_characters.lua" type="server"/>
+	
+	<script src="new-login-panel/c_register.lua" type="client" cache="false"/>
+	
+	<file src="new-login-panel/cinemabars.png" />
+	<file src="new-login-panel/logo.png" />
+	<file src="new-login-panel/loginsong.mp3" />
+
+    <script src="s_main.lua" type="server" />
+    <script src="c_main.lua" type="client"  cache="false"/>
+    <export function="loadSavedData" type="client" />
+    <export function="appendSavedData" type="client" />
+
+    <script src="c_tutorial.lua" type="client"  cache="false"/>
+
+    <script src="s_email_request.lua" type="server" />
+    <script src="c_email_request.lua" type="client" />
+
+    <script src="c_create_character.lua" type="client" />
+    <script src="s_create_character.lua" type="server" />
+
+    <script src="c_options.lua" type="client" />
+
+    <script src="c_update.lua" type="client" />
+
+	<script src="f10-settings\c_f10_settings.lua" type="client"  cache="false"/>
+	<script src="f10-settings\s_f10_settings.lua" type="server" />
+
+	<script src="rules_apps/server_rules_s.lua" type="server" />
+    <script src="rules_apps/server_rules_c.lua" type="client" />
+
+    <script src="s_news.lua" type="server" />
+
+    <export function="checkValidCharacterName" type="client" />
+	<export function="checkValidCharacterName" type="server" />
+
+    <export function="screenStandBy" type="client" />
+
+    <export function="updateAccountSettings" type="client" />
+
+    <file src="img/*.png" />
+
+    <min_mta_version server="1.5.8-9.20957" client="1.5.8-9.20837"></min_mta_version>
+</meta>

@@ -1,0 +1,12 @@
+<meta>
+    <info author="TM" type="script" />
+    <min_mta_version server="1.6.0-9.21765"></min_mta_version>
+    <script src="s_startup.lua" type="server" />
+    <script src="s_gates.lua" type="server" />
+    <script src="c_gates.lua" type="client" cache="false" />
+    
+    <script src="g_gates.lua" type="shared" cache="false" />
+    
+    <script src="s_peds.lua" type="server" />
+    <script src="c_peds.lua" type="client" cache="false" />
+</meta>

@@ -1,0 +1,10 @@
+<meta>
+	<script src="c_rc_cars.lua" type="client" cache="false"/>
+	<script src="g_rc_cars.lua" type="shared" cache="false"/>
+	<script src="s_rc_cars.lua" type="server"/>
+
+	<file src="files/rccar.dff"/>
+	<file src="files/rccar.txd"/>
+	
+	<min_mta_version client="1.5.8-9.20979"></min_mta_version>
+</meta>

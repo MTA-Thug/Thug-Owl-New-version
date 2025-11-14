@@ -1,0 +1,7 @@
+<meta>
+	<script src="client.lua" type="client"/>
+
+	<file src="laeMacPark01.dff" />
+	<file src="laeMacPark01.col" />
+	<file src="macpark1tr_lae.txd" />
+</meta>

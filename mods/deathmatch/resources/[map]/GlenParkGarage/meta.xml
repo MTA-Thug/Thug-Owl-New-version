@@ -1,0 +1,7 @@
+<meta>
+	<script src="client.lua" type="client"/>
+
+	<file src="laeglenpark04.dff" />
+	<file src="laeglenpark04.col" />
+	<file src="laeglenpark04.txd" />
+</meta>

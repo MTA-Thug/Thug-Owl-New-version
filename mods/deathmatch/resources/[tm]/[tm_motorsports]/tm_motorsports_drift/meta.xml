@@ -1,0 +1,8 @@
+<meta>
+	<info type="misc" name="TM Motorsports Drift Resource" author="TMTMTL, with thanks to Dutchman for the drift angle code" version="1.0" />
+	
+	<oop>true</oop>
+	
+	<script src="drift_s.lua" type="server"/>
+	<script src="drift_c.lua" type="client" cache="false"/>
+</meta>

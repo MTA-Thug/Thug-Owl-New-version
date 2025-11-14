@@ -1,0 +1,41 @@
+<meta>
+    <info author="IIYAMA"
+          version="1.2.0"
+          name="Airplane"
+          type="script"
+          description="This resource creates aircraft flying around the map. This resource does have settings, which you can modify in Admin panel." />
+    <!-- scripts -->
+    <script src="config_s.lua"
+            type="server" />
+    <script src="main_shared.lua"
+            type="shared" />
+    <script src="cluster_shared.lua"
+            type="shared" />
+    <script src="mapHeight_s.lua"
+            type="server" />
+    <script src="main_c.lua"
+            type="client" />
+    <script src="main_s.lua"
+            type="server" />
+    <include resource="servertimesync"
+             minversion="1.1.0" />
+    <min_mta_version server="1.5.9-9.21048.0"
+                     client="1.5.9-9.21048.0" />
+    <settings>
+        <setting name="*demoMode"
+                 value="true"
+                 friendlyname="Demostration of the automatic capability of the resource."
+                 accept="true,false"
+                 desc="If set to true, it displayes what the resource is automatic capable of. If set to false, you have to configurate your own aircraft." />
+        <setting name="*debugMode"
+                 value="false"
+                 friendlyname="Debug information visibility status."
+                 accept="true,false"
+                 desc="View debug information about the resource. Useful for developing." />
+        <setting name="*aircraftQuantity"
+                 value="[30]"
+                 friendlyname="Aircraft quantity"
+                 examples="0 / 100 / 199 / 1000 / etc."
+                 desc="Aircraft quantity when demoMode is enabled." />
+    </settings>
+</meta>

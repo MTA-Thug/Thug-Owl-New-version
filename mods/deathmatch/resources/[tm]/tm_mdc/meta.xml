@@ -1,0 +1,39 @@
+<meta>
+	<script src="mdc.lua" />
+	<script src="mdc_g.lua" type="shared"  cache="false"/>
+	<script src="mdc_c.lua" type="client"  cache="false"/>
+	
+	<script src="gui/main.lua" type="client" cache="false"/>
+	<script src="gui/search.lua" type="client"  cache="false"/>
+	<script src="gui/add_apb.lua" type="client"  cache="false"/>
+	
+	<script src="gui/display_person.lua" type="client"  cache="false"/>
+	<script src="gui/display_vehicle.lua" type="client"  cache="false"/>
+	<script src="gui/display_license_app.lua" type="client"  cache="false"/>
+	<script src="gui/display_property.lua" type="client"  cache="false"/>
+	
+	<script src="gui/system_supervisor.lua" type="client"  cache="false"/>
+	<script src="gui/account_settings.lua" type="client"  cache="false"/>
+	
+	<script src="gui/state_settings.lua" type="client"  cache="false"/>
+	<script src="gui/tolls.lua" type="client" cache="false"/>
+	
+	<file src="img/red.png"/>
+	<file src="img/green.png"/>
+	<file src="img/add.png"/>
+	<file src="img/settings.png"/>
+	<file src="img/search.png"/>
+	<file src="img/tolls.png"/>
+	<file src="img/bg.png"/>
+	<file src="img/bezel.png"/>
+	<file src="img/bezellights.png"/>
+	
+	<file src="img/factions/0.png"/>
+	<file src="img/factions/1.png"/>
+	<file src="img/factions/3.png"/>
+	<file src="img/factions/7.png"/>
+	
+	<export function="serverMDCLogin" type="server"/>
+	<export function="getPlayerPilotLicenses" type="server"/>
+	<export function="hasMDCPermissions" type="shared"/>
+</meta>

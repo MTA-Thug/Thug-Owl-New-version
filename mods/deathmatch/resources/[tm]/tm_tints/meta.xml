@@ -1,0 +1,12 @@
+<meta>
+    <info description="Tinted Windows" version="1.0" author="TMTMTL" type="script" />
+    <min_mta_version client="1.5.6-9.14652"></min_mta_version>
+    
+    <file src="tinted_windows.fx" type="client" cache="false" />
+    <file src="mta-helper.fx" type="client" cache="false" />
+    <file src="fix.fx" />
+    <file src="glassfix.png" />
+    
+    <script src="c_tinted_windows.lua" type="client" cache="false" />
+    <script src="s_tinted_windows.lua" type="server" />
+</meta>

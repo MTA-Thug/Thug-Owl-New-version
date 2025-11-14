@@ -1,0 +1,12 @@
+<meta>
+    <info author="TMTMTL" type="script" description="TMTMTL" />	
+    <script src="g_scuba.lua" type="shared" protected="true" />
+    <script src="c_scuba_mods.lua" type="client" protected="true" />
+    <script src="c_scuba.lua" type="client" protected="true" />
+    <script src="s_scuba.lua" type="server" protected="true" />
+    <script src="s_shipwrecks.lua" type="server" protected="true" />	    <file src="files/goggles.png" />
+	
+	<file src="files/shipwreck.dff" />
+    <file src="files/shipwreck.txd" />
+    <file src="files/shipwreck.col" />
+</meta>

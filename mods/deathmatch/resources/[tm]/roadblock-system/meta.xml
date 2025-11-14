@@ -1,0 +1,14 @@
+<meta>
+    <info author="TMTMTL" type="script" description="Roadblock System" />
+    <min_mta_version client="1.5.8-9.20675"></min_mta_version>
+    
+    <script src="g_roadblocks.lua" type="shared" cache="false" />
+    <script src="s_roadblocks.lua" type="server" />
+    <script src="s_roadblocks_load.lua" type="server" />
+    <script src="c_roadblocks.lua" type="client" cache="false" />
+    <script src="c_roadblock_rightclick.lua" type="client" cache="false" />
+    
+    <file src="itembg.png" type="client" />
+	
+	<export function="createRoadBlockGUI" type="client"/>
+</meta>

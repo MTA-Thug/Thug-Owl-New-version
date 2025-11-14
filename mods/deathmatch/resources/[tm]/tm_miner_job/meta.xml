@@ -1,0 +1,9 @@
+<meta>
+	<info author="TMTMTL" type="script" description="Reload.lv Miner Job"/>
+
+	<script src="c_miner.lua" type="client" cache="false"/>
+	<script src="g_miner.lua" type="shared" cache="false"/>
+	<script src="s_miner.lua" type="server"/>
+	
+	<file src="files/miningicon.png"/>
+</meta>

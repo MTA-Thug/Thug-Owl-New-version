@@ -1,0 +1,15 @@
+<meta>
+    <oop>true</oop>
+    <info author="TMTMTL//NANDO//HEX" type="script" description="Veh Uploader" />
+    <min_mta_version server="1.5.2"></min_mta_version>
+    <script src="c_vehuploader_gui.lua" type="client" cache="false" />
+    <script src="s_vehuploader.lua" type="server" />
+    <script src="upload/howto.lua" type="client" />
+    <!-- SEPERATOR -->
+    
+    
+    <file src="vehs/6/90000.txd"></file>
+    <file src="vehs/6/90000.dff"></file>
+    <file src="vehs/37/90002.txd"></file>
+    <file src="vehs/37/90002.dff"></file>
+</meta>

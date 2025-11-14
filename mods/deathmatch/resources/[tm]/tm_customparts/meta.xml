@@ -1,0 +1,17 @@
+<meta>
+    <info author="Adams" type="script" version="1.0" name="Vehicle Resource" />
+    <min_mta_version server="1.5.8-9.20837" client="1.5.7-9.20642"></min_mta_version>
+
+    <script src="c_vehicle_parts.lua" type="client" cache="false" />
+    <script src="g_vehicle_parts.lua" type="shared" />
+    <script src="s_vehicle_parts.lua" type="server" />
+	
+    <export function="getCustomVehicleParts" type="shared" />
+    <export function="getVehiclePartName" type="shared" />
+    <export function="getVehiclePartSlot" type="shared" />
+    <export function="reloadVehicleParts" type="server" />
+    <export function="removeVehiclePart" type="server" />
+    <export function="fitVehiclePart" type="server" />
+    <export function="canVehicleAcceptPart" type="shared" />
+    <export function="doesVehicleHavePartOnSlot" type="shared" />
+</meta>

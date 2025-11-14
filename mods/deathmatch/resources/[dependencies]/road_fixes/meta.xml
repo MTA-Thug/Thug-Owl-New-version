@@ -1,0 +1,41 @@
+<meta>
+    <!-- Nando -->
+    <script src="c_replace.lua" type="client" cache="false"/>
+    
+    <file src="models/roads/airpurt2_las.dff"/>
+    <file src="models/roads/airpurt2_las.col"/>
+    <file src="models/roads/LAroadsbrk_05_LAs.col"/>
+    <file src="models/roads/lawroads_law01.dff"/>
+    <file src="models/roads/lawroads_law01.col"/>
+    <file src="models/roads/roads01_lan.dff"/>
+    <file src="models/roads/BTOLAND1ct_LAS.dff"/>
+    <file src="models/roads/BTOLAND1ct_LAS.col"/>
+    <file src="models/roads/road05_lan2.dff"/>
+    <file src="models/roads/Roads01b_LAn.dff"/>
+    <file src="models/roads/Roads01b_LAn.col"/>
+    <file src="models/roads/lawroads_law21.dff"/>
+    <file src="models/roads/lawroads_law21.col"/>
+    <file src="models/roads/Roads22_LAn.txd"/>
+    <file src="models/roads/Roads22_LAn.dff"/>
+    <file src="models/roads/Roads22_LAn.col"/>
+    <file src="models/roads/hedge01_law.dff"/>
+    <file src="models/roads/hedge01_law.col"/>
+    <file src="models/roads/Roads29_LAw2.dff"/>
+    <file src="models/roads/Roads29_LAw2.col"/>
+    <file src="models/roads/NWCSTRD2_las2.dff"/>
+    <file src="models/roads/NWCSTRD2_las2.col"/>
+    <file src="models/roads/Roads10_LAw2.dff"/>
+    <file src="models/roads/Roads08_LAw2.dff"/>
+    <file src="models/roads/Roads08_LAw2.col"/>
+    <file src="models/roads/lawroads_law12.txd"/>
+    <file src="models/roads/lawroads_law12.dff"/>
+    <file src="models/roads/lawroads_law12.col"/>
+    <file src="models/roads/lawroads_law16.dff"/>
+    <file src="models/roads/lawroads_law16.col"/>
+    <file src="models/roads/road_lawn29.dff"/>
+    <file src="models/roads/road_lawn11.dff"/>
+    <file src="models/roads/LAcityped1_LAs.dff"/>
+    <file src="models/roads/LAcityped1_LAs.col"/>
+    <file src="models/roads/lawroads_law10.dff"/>
+    <file src="models/roads/lawroads_law10.col"/>
+</meta>

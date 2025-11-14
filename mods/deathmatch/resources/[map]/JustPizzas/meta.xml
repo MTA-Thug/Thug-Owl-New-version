@@ -1,0 +1,9 @@
+<meta>
+    <map src="justpizzasext.map" dimension="0"></map>
+    <script src="c_pizza.lua" type="client" />
+    <file src="foodlawn.txd" cache="false" />
+    
+    <script src="mapEditorScriptingExtension_s.lua" type="server"></script>
+    <script src="mapEditorScriptingExtension_c.lua" type="client" validate="false"></script>
+    <min_mta_version server="1.5.8-9.20957"></min_mta_version>
+</meta>

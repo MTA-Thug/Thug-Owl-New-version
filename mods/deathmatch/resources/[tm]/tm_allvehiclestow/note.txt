@@ -1,0 +1,8 @@
+As far as I know, this is trailers done and dusted, synch fixed etc.
+I made the simple synch fix like 6-7 years ago and at the time it was the best and simplest way I found to fix them
+
+If you take a look at the "trailerOffsets" table, you just put the model ID in there(If you're using Nandos new models now, or some form of engineRequestModel, you'll have to make your own check), with the offsets of where the utility trailer needs to be attached.
+
+If you attach it too close, it'll push the parent vehicle forward to like 10000000 velocity, but just set the utiltiy truck alpha as higher than 0 and play around to get good positions.
+
+Trailer model I made some years ago but it still works great, it's also paintable any colour on the primary colour.

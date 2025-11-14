@@ -1,0 +1,18 @@
+<meta>
+    <info type="script" version="2.0" />
+    <min_mta_version client="1.5.8-9.20704"></min_mta_version>
+    
+    <script src="c_lowriders.lua" type="client" cache="false" />
+    <script src="g_lowriders.lua" type="shared" cache="false" />
+    <script src="s_lowriders.lua" type="server" />
+	
+    <export function="startHydraulics" type="server" />
+	
+    <file src="files/on.wav" type="client" />
+    <file src="files/off.wav" type="client" />
+    <file src="files/click.mp3" type="client" />
+    
+    <file src="files/switchbox.png" type="client" />
+    <file src="files/switchon.png" type="client" />
+    <file src="files/switchoff.png" type="client" />
+</meta>

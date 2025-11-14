@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="FTX" type="misc" name="vicetower" description="vicetower by: FTX" />
+     <script src="script.lua" type="client" />
+     <file src="podnosnik_maly.txd" />
+     <file src="podnosnik_duzy.dff" />
+     <file src="podnosnik_duzy.col" />
+
+     <info author="FTX" type="misc" name="vicetower" description="vicetower by: FTX" />
+     <script src="script.lua" type="client" />
+     <file src="podnosnik_maly.txd" />
+     <file src="podnosnik_maly.dff" />
+     <file src="podnosnik_maly.col" />
+
+</meta>
+

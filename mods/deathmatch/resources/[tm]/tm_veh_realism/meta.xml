@@ -1,0 +1,12 @@
+<meta>
+    <info author="Adams // The Man The Myth The Legend" type="script" version="1.0" name="Vehicle Realism Resource" />
+    <min_mta_version client="1.5.8-9.20797"></min_mta_version>
+    <oop>true</oop>
+    <script src="s_vehicle_handling.lua" type="server" />
+    <script src="g_vehicle_handling.lua" type="shared" cache="false" />
+    <script src="c_vehicle_handling.lua" type="client" cache="false" />
+    <script src="s_carcrash.lua" type="server" />
+    <script src="c_carcrash.lua" type="client" cache="false" />
+	
+    <script src="c_vehicle_fire.lua" type="client" cache="false"/>
+</meta>

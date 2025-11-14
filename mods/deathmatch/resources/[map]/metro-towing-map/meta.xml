@@ -1,0 +1,12 @@
+<meta>
+    <!-- Factions -->
+    <script src="c_towing.lua" type="client" cache="false" />
+    
+    <file src="files/railway_las.txd" />
+    <file src="files/unionstwar_las.col" />
+    <file src="files/unionstwarc2_las.col" />
+    <file src="files/unionstwar_las.dff" />
+    <file src="files/unionstwarc2_las.dff" />
+
+    <min_mta_version server="1.5.8-9.20957"></min_mta_version>
+</meta>

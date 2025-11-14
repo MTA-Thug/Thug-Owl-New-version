@@ -1,0 +1,8 @@
+<meta>
+    <script src="s_blueberry_garage.lua" type="server" />
+    <script src="c_blueberry_garage.lua" type="client" cache="false" />
+    
+    <file src="files/ce_terminal1.dff" cache="false" />
+    <file src="files/ce_terminal.txd" />
+    <file src="files/ce_terminal1.col" cache="false" />
+</meta>

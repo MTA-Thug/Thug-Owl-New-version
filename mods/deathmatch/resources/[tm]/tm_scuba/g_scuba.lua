@@ -1,0 +1,1 @@
+cargoBoatWreckID = 2267

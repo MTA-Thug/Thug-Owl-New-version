@@ -1,0 +1,14 @@
+<meta>
+    <script src="s_rental.lua" type="server"/>
+    <script src="g_rental.lua" type="shared" cache="false" />
+    <script src="c_rental.lua" type="client" cache="false" />
+	
+    <script src="client.lua" type="client" cache="false" />
+    <script src="server.lua" type="server" />
+    
+    <file src="files/448.dff" />
+    <file src="files/448.txd" />
+    <file src="files/bike.ifp" />
+	
+    <min_mta_version client="1.5.7-9.20642"></min_mta_version>
+</meta>

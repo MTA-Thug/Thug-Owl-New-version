@@ -1,0 +1,24 @@
+<map edf:definitions="editor_main">
+    <removeWorldObject id="removeWorldObject (vgs_palm03) (1)" radius="14.100514" interior="-1" model="712" lodModel="0" posX="354.75781" posY="-1659.3437" posZ="41.32031" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (veg_palm04) (1)" radius="22.657042" interior="-1" model="620" lodModel="0" posX="339.95313" posY="-1662.2422" posZ="31.13281" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (veg_palm02) (1)" radius="19.19784" interior="-1" model="621" lodModel="0" posX="323.42969" posY="-1659.6172" posZ="31.28906" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (1)" radius="50" interior="-1" model="1408" lodModel="0" posX="330.34375" posY="-1661.6797" posZ="33.1875" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (2)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="357.50781" posY="-1663.5781" posZ="32.42969" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (3)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="352.07813" posY="-1663.2266" posZ="32.67188" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (4)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="346.64844" posY="-1662.8047" posZ="33.00781" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (5)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="335.78125" posY="-1662.1016" posZ="33.24219" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (6)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="341.21875" posY="-1662.4531" posZ="33.19531" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (7)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="325.07813" posY="-1661.2344" posZ="33.10156" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (8)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="319.64844" posY="-1660.8828" posZ="33.14063" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (9)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="276.99219" posY="-1653.5625" posZ="32.92969" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (10)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="282.35156" posY="-1654.5" posZ="32.96875" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (11)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="287.53906" posY="-1656.1094" posZ="33" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (12)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="292.625" posY="-1658.0547" posZ="33.01563" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (13)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="297.86719" posY="-1659.2344" posZ="32.90625" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (14)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="303.30469" posY="-1659.6484" posZ="33.02344" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (15)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="308.74219" posY="-1660" posZ="33.03906" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (DYN_F_WOOD_2) (16)" radius="4.7931862" interior="-1" model="1408" lodModel="0" posX="314.21094" posY="-1660.4687" posZ="33.08594" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (veg_palm04) (2)" radius="22.657042" interior="-1" model="620" lodModel="0" posX="295.92969" posY="-1659.1016" posZ="31.97656" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (tree_hipoly08) (1)" radius="15.491784" interior="-1" model="730" lodModel="0" posX="311.57031" posY="-1657.1562" posZ="31.92188" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+    <removeWorldObject id="removeWorldObject (veg_palm02) (2)" radius="19.19784" interior="-1" model="621" lodModel="0" posX="276.38281" posY="-1650.5547" posZ="31.28906" rotX="0" rotY="0" rotZ="0"></removeWorldObject>
+</map>
